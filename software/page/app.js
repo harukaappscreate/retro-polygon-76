@@ -195,7 +195,7 @@ function step(ms) {
   const fk = [now.gen, v[1].toFixed(2), v[2].toFixed(2), v[3].toFixed(2), v[4].toFixed(2), v[5], now.light.toFixed(2)].join(); if (fk !== faceKey) { faceKey = fk; const k = X.grid(), i = GRID.indexOf(k), p = X.face(); lcd[i].image.data.set(new Uint8Array(X.memory.buffer, p, k * k * 4)); lcd[i].needsUpdate = true; glass.map = lcd[i]; glass.color.setScalar(.12 + .88 * now.light); dirty = true;
     if (step.gens !== false) gens.forEach((e, i) => { const n = GRID[i]; e.im.data.set(new Uint8Array(X.memory.buffer, X.face_of(i), n * n * 4)); e.x.putImageData(e.im, 0, 0); }); }
   shine(); if (step.soon) { step.soon = false; label(); } if (st.t !== was) { $('#bar').value = Math.round(st.t * 1000); dirty = true; }
-  if (dirty && step.see !== false && !api.dark) { dirty = false; const a = performance.now(); place(); skinLook(); look(); paint(); const c = performance.now() - a; slow = slow * .92 + c * .08; if (slow > 34 && ratio > .8) { ratio *= .8; slow = 16; size(); } }
+  if (dirty && step.see !== false && !api.dark) { dirty = false; const a = performance.now(); place(); skinLook(); look(); paint(); const c = Math.min(80, performance.now() - a); slow = slow * .92 + c * .08; if (slow > 34 && ratio > .8) { ratio *= .8; slow = 16; size(); } }      // one long picture, when it gets ready, does not count
   requestAnimationFrame(step);
 }
 new IntersectionObserver(e => { step.see = e.at(-1).isIntersecting; dirty = true; }).observe($('#stage')); new IntersectionObserver(e => { step.gens = e.at(-1).isIntersecting; faceKey = ''; }).observe($('#gens'));
