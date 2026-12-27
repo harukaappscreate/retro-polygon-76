@@ -1,0 +1,253 @@
+(footprint "Molex_0525592852"
+  (version 20221018)
+  (generator pcbnew)
+  (layer "F.Cu")
+  (descr "Molex 0525592852, FFC/FPC connector, 28 contacts, 0.5 mm, upright, 3.9 mm high. The gold of the cable looks to the odd row")
+  (attr smd)
+  (fp_text reference "REF**"
+    (at 0 -1.2)
+    (layer "F.Fab")
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15)))
+    (tstamp a5cb337f-20ed-4e67-a32b-62bca46f21e9))
+  (fp_text value "Molex_0525592852"
+    (at 0 1.2)
+    (layer "F.Fab")
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15)))
+    (tstamp f8fded5e-81a6-4695-863f-b8a68b2cd3c7))
+  (pad "1" smd rect
+    (at -6.75 1.4)
+    (size 0.6 1.5)
+    (layers "F.Cu" "F.Paste" "F.Mask")
+    (tstamp d9791c59-f7dd-4905-b690-080d6c8b9909))
+  (pad "2" smd rect
+    (at -6.25 -1.4)
+    (size 0.6 1.5)
+    (layers "F.Cu" "F.Paste" "F.Mask")
+    (tstamp 56088e03-7288-4ad7-be61-437a676f8f79))
+  (pad "3" smd rect
+    (at -5.75 1.4)
+    (size 0.6 1.5)
+    (layers "F.Cu" "F.Paste" "F.Mask")
+    (tstamp cb4f2dd1-ef09-4cfe-9fac-efa09dc102de))
+  (pad "4" smd rect
+    (at -5.25 -1.4)
+    (size 0.6 1.5)
+    (layers "F.Cu" "F.Paste" "F.Mask")
+    (tstamp 63fef968-49ce-45e5-8c25-2bd2d56982c0))
+  (pad "5" smd rect
+    (at -4.75 1.4)
+    (size 0.6 1.5)
+    (layers "F.Cu" "F.Paste" "F.Mask")
+    (tstamp 08edd7af-893f-4aa6-9015-8200a101bf83))
+  (pad "6" smd rect
+    (at -4.25 -1.4)
+    (size 0.6 1.5)
+    (layers "F.Cu" "F.Paste" "F.Mask")
+    (tstamp bc74bcf2-1e3f-471e-9077-16833ab53237))
+  (pad "7" smd rect
+    (at -3.75 1.4)
+    (size 0.6 1.5)
+    (layers "F.Cu" "F.Paste" "F.Mask")
+    (tstamp 6923fc23-3164-44ce-bc1c-96103bd6bc20))
+  (pad "8" smd rect
+    (at -3.25 -1.4)
+    (size 0.6 1.5)
+    (layers "F.Cu" "F.Paste" "F.Mask")
+    (tstamp 4d7aaf30-cd45-4026-8714-127c4d9a7729))
+  (pad "9" smd rect
+    (at -2.75 1.4)
+    (size 0.6 1.5)
+    (layers "F.Cu" "F.Paste" "F.Mask")
+    (tstamp 4d5e381c-836d-43e4-ac7a-f095283e8ae3))
+  (pad "10" smd rect
+    (at -2.25 -1.4)
+    (size 0.6 1.5)
+    (layers "F.Cu" "F.Paste" "F.Mask")
+    (tstamp d727edec-d41e-4841-bf10-40b2ff75fee3))
+  (pad "11" smd rect
+    (at -1.75 1.4)
+    (size 0.6 1.5)
+    (layers "F.Cu" "F.Paste" "F.Mask")
+    (tstamp 36f360f9-015c-4aee-806b-a08072233a55))
+  (pad "12" smd rect
+    (at -1.25 -1.4)
+    (size 0.6 1.5)
+    (layers "F.Cu" "F.Paste" "F.Mask")
+    (tstamp d7820743-b374-4a82-b3d3-65038af52e7b))
+  (pad "13" smd rect
+    (at -0.75 1.4)
+    (size 0.6 1.5)
+    (layers "F.Cu" "F.Paste" "F.Mask")
+    (tstamp 7f9f5962-c1f6-400d-9bfb-2b609c666115))
+  (pad "14" smd rect
+    (at -0.25 -1.4)
+    (size 0.6 1.5)
+    (layers "F.Cu" "F.Paste" "F.Mask")
+    (tstamp 8653d775-7e75-4e02-b76d-b59b6ee6ed00))
+  (pad "15" smd rect
+    (at 0.25 1.4)
+    (size 0.6 1.5)
+    (layers "F.Cu" "F.Paste" "F.Mask")
+    (tstamp 196fcd09-371f-494c-bee0-c14eaf172037))
+  (pad "16" smd rect
+    (at 0.75 -1.4)
+    (size 0.6 1.5)
+    (layers "F.Cu" "F.Paste" "F.Mask")
+    (tstamp a7621fee-b5c2-465d-8ae2-c5866893da27))
+  (pad "17" smd rect
+    (at 1.25 1.4)
+    (size 0.6 1.5)
+    (layers "F.Cu" "F.Paste" "F.Mask")
+    (tstamp 18daf23b-7894-4a0b-a178-4dbd74077b86))
+  (pad "18" smd rect
+    (at 1.75 -1.4)
+    (size 0.6 1.5)
+    (layers "F.Cu" "F.Paste" "F.Mask")
+    (tstamp 3866b2ad-ee90-418d-a828-0b2f1f2de860))
+  (pad "19" smd rect
+    (at 2.25 1.4)
+    (size 0.6 1.5)
+    (layers "F.Cu" "F.Paste" "F.Mask")
+    (tstamp f3c755fc-bc18-4657-b1a4-d42a4d2d1291))
+  (pad "20" smd rect
+    (at 2.75 -1.4)
+    (size 0.6 1.5)
+    (layers "F.Cu" "F.Paste" "F.Mask")
+    (tstamp e023f828-c394-439c-8dbb-e95e80a3c1fd))
+  (pad "21" smd rect
+    (at 3.25 1.4)
+    (size 0.6 1.5)
+    (layers "F.Cu" "F.Paste" "F.Mask")
+    (tstamp 42c1f1bc-7dc7-4542-9cab-275cb3c3a1a6))
+  (pad "22" smd rect
+    (at 3.75 -1.4)
+    (size 0.6 1.5)
+    (layers "F.Cu" "F.Paste" "F.Mask")
+    (tstamp 72803a75-ddb2-4bcf-a808-571af1b93de4))
+  (pad "23" smd rect
+    (at 4.25 1.4)
+    (size 0.6 1.5)
+    (layers "F.Cu" "F.Paste" "F.Mask")
+    (tstamp 860bde7c-9e98-4eef-83fd-28f6af32e32e))
+  (pad "24" smd rect
+    (at 4.75 -1.4)
+    (size 0.6 1.5)
+    (layers "F.Cu" "F.Paste" "F.Mask")
+    (tstamp bd172390-1409-4fc0-b936-66b42f6201d6))
+  (pad "25" smd rect
+    (at 5.25 1.4)
+    (size 0.6 1.5)
+    (layers "F.Cu" "F.Paste" "F.Mask")
+    (tstamp 29b52f3d-422a-45ee-b730-484fdbe31617))
+  (pad "26" smd rect
+    (at 5.75 -1.4)
+    (size 0.6 1.5)
+    (layers "F.Cu" "F.Paste" "F.Mask")
+    (tstamp b69a9558-78f9-4458-8d1d-4923729c1abc))
+  (pad "27" smd rect
+    (at 6.25 1.4)
+    (size 0.6 1.5)
+    (layers "F.Cu" "F.Paste" "F.Mask")
+    (tstamp cc72c523-e236-4853-9254-b4a45107913b))
+  (pad "28" smd rect
+    (at 6.75 -1.4)
+    (size 0.6 1.5)
+    (layers "F.Cu" "F.Paste" "F.Mask")
+    (tstamp f603788c-264a-4f0a-bd88-d51ea435fcf2))
+  (pad "MP" smd rect
+    (at -7.75 -1.4)
+    (size 0.8 1.5)
+    (layers "F.Cu" "F.Paste" "F.Mask")
+    (tstamp 7da40c45-1afc-44b1-838e-ce8ceee535f7))
+  (pad "MP" smd rect
+    (at -7.75 1.4)
+    (size 0.8 1.5)
+    (layers "F.Cu" "F.Paste" "F.Mask")
+    (tstamp 6d697f68-177c-4e15-a955-d9a1c5e4cc9c))
+  (pad "MP" smd rect
+    (at 7.75 -1.4)
+    (size 0.8 1.5)
+    (layers "F.Cu" "F.Paste" "F.Mask")
+    (tstamp 4e200afe-c842-45d8-8310-952dfb07e419))
+  (pad "MP" smd rect
+    (at 7.75 1.4)
+    (size 0.8 1.5)
+    (layers "F.Cu" "F.Paste" "F.Mask")
+    (tstamp 14c8e8ee-67f8-4113-8571-206290a959f4))
+  (fp_line
+    (start -9.45 -1.15)
+    (end 9.45 -1.15)
+    (stroke
+      (width 0.1)
+      (type solid))
+    (layer "F.Fab")
+    (tstamp eb8deab3-3a79-4a79-8751-b3e6e6249409))
+  (fp_line
+    (start 9.45 -1.15)
+    (end 9.45 1.15)
+    (stroke
+      (width 0.1)
+      (type solid))
+    (layer "F.Fab")
+    (tstamp 25b07504-2ca4-4edd-9b2e-9b93982f7f95))
+  (fp_line
+    (start 9.45 1.15)
+    (end -9.45 1.15)
+    (stroke
+      (width 0.1)
+      (type solid))
+    (layer "F.Fab")
+    (tstamp 0f8e6ccd-14b6-4ef3-999e-431d22ff0983))
+  (fp_line
+    (start -9.45 1.15)
+    (end -9.45 -1.15)
+    (stroke
+      (width 0.1)
+      (type solid))
+    (layer "F.Fab")
+    (tstamp 9d4c8c1d-003c-426e-bd31-de053091a3f2))
+  (fp_line
+    (start -10.1 -2.4)
+    (end 10.1 -2.4)
+    (stroke
+      (width 0.05)
+      (type solid))
+    (layer "F.CrtYd")
+    (tstamp 7925f231-279c-459e-ac81-cb4c58f1b934))
+  (fp_line
+    (start 10.1 -2.4)
+    (end 10.1 2.4)
+    (stroke
+      (width 0.05)
+      (type solid))
+    (layer "F.CrtYd")
+    (tstamp 09c29e6f-a978-4cbd-a974-da5f68be9e6e))
+  (fp_line
+    (start 10.1 2.4)
+    (end -10.1 2.4)
+    (stroke
+      (width 0.05)
+      (type solid))
+    (layer "F.CrtYd")
+    (tstamp 4482664c-5ef9-4c32-a8c4-d7e3be034651))
+  (fp_line
+    (start -10.1 2.4)
+    (end -10.1 -2.4)
+    (stroke
+      (width 0.05)
+      (type solid))
+    (layer "F.CrtYd")
+    (tstamp 59f55828-697d-47f7-a73f-ccf882a07e7c))
+  (model "${KIPRJMOD}/lib/PolyParts.3dshapes/Molex_0525592852.wrl"
+    (offset
+      (xyz 0 0 0))
+    (scale
+      (xyz 1 1 1))
+    (rotate
+      (xyz 0 0 0))))

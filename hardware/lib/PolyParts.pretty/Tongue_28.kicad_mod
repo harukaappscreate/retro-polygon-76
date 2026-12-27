@@ -1,0 +1,162 @@
+(footprint "Tongue_28"
+  (version 20221018)
+  (generator pcbnew)
+  (layer "F.Cu")
+  (descr "End of the tongue: 28 contacts, 0.35 x 4.0 mm, 0.5 mm apart, on the back")
+  (attr exclude_from_pos_files exclude_from_bom)
+  (fp_text reference "REF**"
+    (at 0 -1.2)
+    (layer "F.Fab")
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15)))
+    (tstamp 93eecf93-7c5d-4b65-9c97-bd3c7a0c8f11))
+  (fp_text value "Tongue_28"
+    (at 0 1.2)
+    (layer "F.Fab")
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15)))
+    (tstamp d054b7ea-2c5e-4989-a1e8-043c76e7db8c))
+  (pad "1" smd rect
+    (at -6.75 153.202)
+    (size 0.35 4)
+    (layers "B.Cu" "B.Mask")
+    (tstamp 307b272c-ba19-428a-859d-cb1ee8d8fe59))
+  (pad "2" smd rect
+    (at -6.25 153.202)
+    (size 0.35 4)
+    (layers "B.Cu" "B.Mask")
+    (tstamp 705a97c1-7ab9-4308-85a3-39e3cc42971d))
+  (pad "3" smd rect
+    (at -5.75 153.202)
+    (size 0.35 4)
+    (layers "B.Cu" "B.Mask")
+    (tstamp 1c7ca6c5-54b2-41f8-9e77-64a3173060c7))
+  (pad "4" smd rect
+    (at -5.25 153.202)
+    (size 0.35 4)
+    (layers "B.Cu" "B.Mask")
+    (tstamp ccefd1f1-0657-4923-ae82-de3f2c7554a1))
+  (pad "5" smd rect
+    (at -4.75 153.202)
+    (size 0.35 4)
+    (layers "B.Cu" "B.Mask")
+    (tstamp 864e32dd-4ff4-4585-91a4-3bdf4bfc2194))
+  (pad "6" smd rect
+    (at -4.25 153.202)
+    (size 0.35 4)
+    (layers "B.Cu" "B.Mask")
+    (tstamp 7341d3f6-395e-45fa-a2a6-7d562c6c1b6f))
+  (pad "7" smd rect
+    (at -3.75 153.202)
+    (size 0.35 4)
+    (layers "B.Cu" "B.Mask")
+    (tstamp 85c49849-94a8-463b-bd55-0a0b2576dbce))
+  (pad "8" smd rect
+    (at -3.25 153.202)
+    (size 0.35 4)
+    (layers "B.Cu" "B.Mask")
+    (tstamp b66074cc-9c45-46b1-817e-478ae88d484d))
+  (pad "9" smd rect
+    (at -2.75 153.202)
+    (size 0.35 4)
+    (layers "B.Cu" "B.Mask")
+    (tstamp 54b2022f-31f9-40bd-b9fa-7a4667c0736a))
+  (pad "10" smd rect
+    (at -2.25 153.202)
+    (size 0.35 4)
+    (layers "B.Cu" "B.Mask")
+    (tstamp 77f12ce7-aeef-46b7-831d-0e40666775cf))
+  (pad "11" smd rect
+    (at -1.75 153.202)
+    (size 0.35 4)
+    (layers "B.Cu" "B.Mask")
+    (tstamp 0eac7976-62c9-4f7d-8655-f57931526484))
+  (pad "12" smd rect
+    (at -1.25 153.202)
+    (size 0.35 4)
+    (layers "B.Cu" "B.Mask")
+    (tstamp 4ef1fd5c-46e2-46b7-8c36-a001c7272c4e))
+  (pad "13" smd rect
+    (at -0.75 153.202)
+    (size 0.35 4)
+    (layers "B.Cu" "B.Mask")
+    (tstamp 5b0997aa-371c-4d14-83c0-0bae878fe4ee))
+  (pad "14" smd rect
+    (at -0.25 153.202)
+    (size 0.35 4)
+    (layers "B.Cu" "B.Mask")
+    (tstamp 0c4e4573-8754-4fd5-8ae3-d5ba2e913a3a))
+  (pad "15" smd rect
+    (at 0.25 153.202)
+    (size 0.35 4)
+    (layers "B.Cu" "B.Mask")
+    (tstamp 272c854e-0c06-46af-90f9-6a4e58eefa87))
+  (pad "16" smd rect
+    (at 0.75 153.202)
+    (size 0.35 4)
+    (layers "B.Cu" "B.Mask")
+    (tstamp 6ff6cc4c-ba1b-4143-a079-7721736caef4))
+  (pad "17" smd rect
+    (at 1.25 153.202)
+    (size 0.35 4)
+    (layers "B.Cu" "B.Mask")
+    (tstamp 2c9cacd5-df54-40b5-a889-a6758ccc22af))
+  (pad "18" smd rect
+    (at 1.75 153.202)
+    (size 0.35 4)
+    (layers "B.Cu" "B.Mask")
+    (tstamp afedb85d-5296-4e3c-9bcb-6cfcf29184c6))
+  (pad "19" smd rect
+    (at 2.25 153.202)
+    (size 0.35 4)
+    (layers "B.Cu" "B.Mask")
+    (tstamp 2527120f-0c5c-4b01-b6ff-b3a9f9913770))
+  (pad "20" smd rect
+    (at 2.75 153.202)
+    (size 0.35 4)
+    (layers "B.Cu" "B.Mask")
+    (tstamp c85b0bae-bb17-4bb4-962d-c25469fd9179))
+  (pad "21" smd rect
+    (at 3.25 153.202)
+    (size 0.35 4)
+    (layers "B.Cu" "B.Mask")
+    (tstamp 237a6534-c811-4eeb-a14e-3349285242ac))
+  (pad "22" smd rect
+    (at 3.75 153.202)
+    (size 0.35 4)
+    (layers "B.Cu" "B.Mask")
+    (tstamp 9d29a69a-b366-42a8-bada-325aa29a3cc0))
+  (pad "23" smd rect
+    (at 4.25 153.202)
+    (size 0.35 4)
+    (layers "B.Cu" "B.Mask")
+    (tstamp 69b4ba1c-dc21-466b-ae53-f6d456271860))
+  (pad "24" smd rect
+    (at 4.75 153.202)
+    (size 0.35 4)
+    (layers "B.Cu" "B.Mask")
+    (tstamp 8610ba97-4031-444e-9112-f3feede18503))
+  (pad "25" smd rect
+    (at 5.25 153.202)
+    (size 0.35 4)
+    (layers "B.Cu" "B.Mask")
+    (tstamp 23901540-c16e-4df4-a577-141e6d61acbe))
+  (pad "26" smd rect
+    (at 5.75 153.202)
+    (size 0.35 4)
+    (layers "B.Cu" "B.Mask")
+    (tstamp 7637ccf0-411d-4385-9e8d-7651281dea8e))
+  (pad "27" smd rect
+    (at 6.25 153.202)
+    (size 0.35 4)
+    (layers "B.Cu" "B.Mask")
+    (tstamp e858b76c-7d2f-48ff-b017-e5adba018458))
+  (pad "28" smd rect
+    (at 6.75 153.202)
+    (size 0.35 4)
+    (layers "B.Cu" "B.Mask")
+    (tstamp a6953fcd-0e6e-44bd-90e1-94b4d323bc9e)))

@@ -1,0 +1,73 @@
+(footprint "Touch_heart"
+  (version 20221018)
+  (generator pcbnew)
+  (layer "F.Cu")
+  (descr "Golden area heart, on 1 plates")
+  (attr exclude_from_pos_files exclude_from_bom)
+  (fp_text reference "REF**"
+    (at 0 -1.2)
+    (layer "F.Fab")
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15)))
+    (tstamp 4f0339bf-8277-4bc6-9699-007c06cdf899))
+  (fp_text value "Touch_heart"
+    (at 0 1.2)
+    (layer "F.Fab")
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15)))
+    (tstamp d82d1176-faf8-4711-8ae6-a2f1972afb33))
+  (pad "1" thru_hole circle
+    (at 0 0)
+    (size 0.6 0.6)
+    (drill 0.3)
+    (layers "*.Cu")
+    (tstamp f92d540b-5296-42ab-8595-7ed8228138de))
+  (pad "1" smd custom
+    (at 1.1996 -4.0943)
+    (size 0.5 0.5)
+    (layers "F.Cu")
+    (options
+      (clearance outline)
+      (anchor circle))
+    (primitives
+      (gr_poly
+        (pts
+          (xy 6.2508 0.3445)
+          (xy 4.8508 0.3445)
+          (xy 4.8508 -1.0555)
+          (xy 3.4508 -1.0555)
+          (xy 3.4508 -2.4555)
+          (xy 2.0508 -2.4555)
+          (xy 2.0508 -3.8555)
+          (xy 0.6508 -3.8555)
+          (xy 0.6508 -5.2555)
+          (xy -0.7492 -5.2555)
+          (xy -0.7492 -3.8555)
+          (xy -2.1492 -3.8555)
+          (xy -2.1492 -2.4555)
+          (xy -3.5492 -2.4555)
+          (xy -3.5492 -1.0555)
+          (xy -4.9492 -1.0555)
+          (xy -4.9492 0.3445)
+          (xy -6.3492 0.3445)
+          (xy -6.3492 4.5445)
+          (xy -4.9492 4.5445)
+          (xy -4.9492 5.9445)
+          (xy -2.1492 5.9445)
+          (xy -2.1492 4.5445)
+          (xy -0.7492 4.5445)
+          (xy -0.7492 3.1445)
+          (xy 0.6508 3.1445)
+          (xy 0.6508 4.5445)
+          (xy 2.0508 4.5445)
+          (xy 2.0508 5.9445)
+          (xy 4.8508 5.9445)
+          (xy 4.8508 4.5445)
+          (xy 6.2508 4.5445))
+        (width 0)
+        (fill yes)))
+    (tstamp 7202f13f-b347-4ae2-ae56-84953bc4b2a9)))

@@ -1,0 +1,28 @@
+(footprint "Hole_1.2mm"
+  (version 20221018)
+  (generator pcbnew)
+  (layer "F.Cu")
+  (descr "Hole for the sound, without copper")
+  (attr board_only exclude_from_pos_files exclude_from_bom)
+  (fp_text reference "REF**"
+    (at 0 -1.2)
+    (layer "F.Fab")
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15)))
+    (tstamp a312e637-29ad-4814-a78f-6053df8df8b5))
+  (fp_text value "Hole_1.2mm"
+    (at 0 1.2)
+    (layer "F.Fab")
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15)))
+    (tstamp 7499fee0-4c6a-4223-85a8-8a86f4ca8f49))
+  (pad "" np_thru_hole circle
+    (at 0 0)
+    (size 1.2 1.2)
+    (drill 1.2)
+    (layers "*.Cu" "*.Mask")
+    (tstamp ff9bf8b4-4dab-4faa-942c-9da954da94b9)))

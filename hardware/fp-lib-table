@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "PolyParts")(type "KiCad")(uri "${KIPRJMOD}/lib/PolyParts.pretty")(options "")(descr "RETRO POLYGON 76 - skeleton and floor"))
+)

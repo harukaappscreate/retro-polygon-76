@@ -1,0 +1,165 @@
+(footprint "Bosch_LGA-12_2x2mm_P0.5mm"
+  (version 20221018)
+  (generator pcbnew)
+  (layer "F.Cu")
+  (descr "Bosch BMA456, LGA-12, 2.0 x 2.0 x 0.65 mm. Contact 1 lower left")
+  (attr smd)
+  (fp_text reference "REF**"
+    (at 0 -1.2)
+    (layer "F.Fab")
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15)))
+    (tstamp 2ef9065b-6fe3-4ea5-8b52-957571f42c0e))
+  (fp_text value "Bosch_LGA-12_2x2mm_P0.5mm"
+    (at 0 1.2)
+    (layer "F.Fab")
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15)))
+    (tstamp a6491e2b-91b2-4518-82bd-5f5aed704257))
+  (pad "1" smd rect
+    (at -0.75 0.75)
+    (size 0.3 0.35)
+    (layers "F.Cu" "F.Paste" "F.Mask")
+    (solder_mask_margin 0.05)
+    (tstamp 63bf9de9-f33f-4a58-b698-0fbe5edcccc1))
+  (pad "2" smd rect
+    (at -0.25 0.75)
+    (size 0.3 0.35)
+    (layers "F.Cu" "F.Paste" "F.Mask")
+    (solder_mask_margin 0.05)
+    (tstamp 0d82111e-4c06-4f05-a89b-090133363eba))
+  (pad "3" smd rect
+    (at 0.25 0.75)
+    (size 0.3 0.35)
+    (layers "F.Cu" "F.Paste" "F.Mask")
+    (solder_mask_margin 0.05)
+    (tstamp 4818fcca-3cc0-48a5-9792-c3056b09ffbe))
+  (pad "4" smd rect
+    (at 0.75 0.75)
+    (size 0.3 0.35)
+    (layers "F.Cu" "F.Paste" "F.Mask")
+    (solder_mask_margin 0.05)
+    (tstamp 702d3b66-d73c-4c1b-80aa-c5e64d276124))
+  (pad "5" smd rect
+    (at 0.75 0.25)
+    (size 0.35 0.3)
+    (layers "F.Cu" "F.Paste" "F.Mask")
+    (solder_mask_margin 0.05)
+    (tstamp 55abdf1a-154b-4349-bb24-d85b7d5e445a))
+  (pad "6" smd rect
+    (at 0.75 -0.25)
+    (size 0.35 0.3)
+    (layers "F.Cu" "F.Paste" "F.Mask")
+    (solder_mask_margin 0.05)
+    (tstamp 552fd888-3a38-4db3-8d4b-d425d8e02e46))
+  (pad "7" smd rect
+    (at 0.75 -0.75)
+    (size 0.3 0.35)
+    (layers "F.Cu" "F.Paste" "F.Mask")
+    (solder_mask_margin 0.05)
+    (tstamp 01f3c9aa-0f76-461f-885e-666fca0a4d50))
+  (pad "8" smd rect
+    (at 0.25 -0.75)
+    (size 0.3 0.35)
+    (layers "F.Cu" "F.Paste" "F.Mask")
+    (solder_mask_margin 0.05)
+    (tstamp e64c9aed-9714-403c-a9b8-1c44a8ba76b7))
+  (pad "9" smd rect
+    (at -0.25 -0.75)
+    (size 0.3 0.35)
+    (layers "F.Cu" "F.Paste" "F.Mask")
+    (solder_mask_margin 0.05)
+    (tstamp 626e68e7-fb2d-45b5-890b-fac19b5c34fa))
+  (pad "10" smd rect
+    (at -0.75 -0.75)
+    (size 0.3 0.35)
+    (layers "F.Cu" "F.Paste" "F.Mask")
+    (solder_mask_margin 0.05)
+    (tstamp 8ace3922-54fc-4bf6-bc85-0d4dbe28dae2))
+  (pad "11" smd rect
+    (at -0.75 -0.25)
+    (size 0.35 0.3)
+    (layers "F.Cu" "F.Paste" "F.Mask")
+    (solder_mask_margin 0.05)
+    (tstamp a9de28ca-1051-45a2-865d-0ad574eca0da))
+  (pad "12" smd rect
+    (at -0.75 0.25)
+    (size 0.35 0.3)
+    (layers "F.Cu" "F.Paste" "F.Mask")
+    (solder_mask_margin 0.05)
+    (tstamp 26e87ecb-670e-4658-aac4-d721a108a515))
+  (fp_line
+    (start -1 -1)
+    (end 1 -1)
+    (stroke
+      (width 0.1)
+      (type solid))
+    (layer "F.Fab")
+    (tstamp ef332eb4-a27b-421d-becd-36a8198ca0a1))
+  (fp_line
+    (start 1 -1)
+    (end 1 1)
+    (stroke
+      (width 0.1)
+      (type solid))
+    (layer "F.Fab")
+    (tstamp bd94eccf-1673-4658-a5b7-3dbbc3a836e1))
+  (fp_line
+    (start 1 1)
+    (end -1 1)
+    (stroke
+      (width 0.1)
+      (type solid))
+    (layer "F.Fab")
+    (tstamp 93fa3ef4-ae11-4c2e-8c48-abb3b648e4cf))
+  (fp_line
+    (start -1 1)
+    (end -1 -1)
+    (stroke
+      (width 0.1)
+      (type solid))
+    (layer "F.Fab")
+    (tstamp 837733cb-baeb-45b6-9d9e-1b6c1af09db3))
+  (fp_line
+    (start -1.3 -1.3)
+    (end 1.3 -1.3)
+    (stroke
+      (width 0.05)
+      (type solid))
+    (layer "F.CrtYd")
+    (tstamp 359ed20c-0512-4dcb-83a8-0bad1ac142d4))
+  (fp_line
+    (start 1.3 -1.3)
+    (end 1.3 1.3)
+    (stroke
+      (width 0.05)
+      (type solid))
+    (layer "F.CrtYd")
+    (tstamp 7fd17544-e69d-4c32-93c4-4750cd822d32))
+  (fp_line
+    (start 1.3 1.3)
+    (end -1.3 1.3)
+    (stroke
+      (width 0.05)
+      (type solid))
+    (layer "F.CrtYd")
+    (tstamp 9c46c6b2-f7cd-4365-ac79-9b787fdb43df))
+  (fp_line
+    (start -1.3 1.3)
+    (end -1.3 -1.3)
+    (stroke
+      (width 0.05)
+      (type solid))
+    (layer "F.CrtYd")
+    (tstamp 68457a20-e1c2-4209-b033-c06e995e9d06))
+  (model "${KIPRJMOD}/lib/PolyParts.3dshapes/BMA456.wrl"
+    (offset
+      (xyz 0 0 0))
+    (scale
+      (xyz 1 1 1))
+    (rotate
+      (xyz 0 0 0))))

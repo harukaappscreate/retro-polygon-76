@@ -1,0 +1,403 @@
+(kicad_sch
+  (version 20230121)
+  (generator eeschema)
+  (uuid "81f60a4c-34bd-4dc8-8830-82f889a01128")
+  (paper "A3")
+  (title_block
+    (title "RETRO POLYGON 76 - skeleton and floor")
+    (date "2026-12-28")
+    (rev "0.1")
+    (company "haruka_apps")
+    (comment 1 "Retro Board Jam 2026 entry - not built, not tested")
+    (comment 2 "License: MIT (c) 2026 haruka_apps"))
+  (lib_symbols)
+  (sheet
+    (at 35 60)
+    (size 92 40)
+    (fields_autoplaced)
+    (stroke
+      (width 0.3)
+      (type solid))
+    (fill
+      (color 255 236 214 1))
+    (uuid "04875d5b-0850-41f3-8098-e0748817b4a9")
+    (property "Sheetname" "Power"
+      (at 35 59.3 0)
+      (effects
+        (font
+          (size 2 2))
+        (justify left bottom)))
+    (property "Sheetfile" "retro-polygon-76-bones-power.kicad_sch"
+      (at 35 100.6 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left top)))
+    (instances
+      (project "retro-polygon-76-bones"
+        (path "/81f60a4c-34bd-4dc8-8830-82f889a01128"
+          (page "2")))))
+  (sheet
+    (at 170 60)
+    (size 84 40)
+    (fields_autoplaced)
+    (stroke
+      (width 0.3)
+      (type solid))
+    (fill
+      (color 222 236 255 1))
+    (uuid "577a2d7d-f41d-45a1-94c4-707a8492c62d")
+    (property "Sheetname" "Brain"
+      (at 170 59.3 0)
+      (effects
+        (font
+          (size 2 2))
+        (justify left bottom)))
+    (property "Sheetfile" "retro-polygon-76-bones-brain.kicad_sch"
+      (at 170 100.6 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left top)))
+    (instances
+      (project "retro-polygon-76-bones"
+        (path "/81f60a4c-34bd-4dc8-8830-82f889a01128"
+          (page "3")))))
+  (sheet
+    (at 300 60)
+    (size 88 48)
+    (fields_autoplaced)
+    (stroke
+      (width 0.3)
+      (type solid))
+    (fill
+      (color 255 244 204 1))
+    (uuid "e4dc49e8-b333-4a96-9d0a-ed9112f38a01")
+    (property "Sheetname" "Skin"
+      (at 300 59.3 0)
+      (effects
+        (font
+          (size 2 2))
+        (justify left bottom)))
+    (property "Sheetfile" "retro-polygon-76-bones-tongue.kicad_sch"
+      (at 300 108.6 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left top)))
+    (instances
+      (project "retro-polygon-76-bones"
+        (path "/81f60a4c-34bd-4dc8-8830-82f889a01128"
+          (page "4")))))
+  (sheet
+    (at 300 136)
+    (size 88 28)
+    (fields_autoplaced)
+    (stroke
+      (width 0.3)
+      (type solid))
+    (fill
+      (color 226 244 226 1))
+    (uuid "53676945-b3f8-4ae6-aa3c-07bbf2976f46")
+    (property "Sheetname" "Display"
+      (at 300 135.3 0)
+      (effects
+        (font
+          (size 2 2))
+        (justify left bottom)))
+    (property "Sheetfile" "retro-polygon-76-bones-display.kicad_sch"
+      (at 300 164.6 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left top)))
+    (instances
+      (project "retro-polygon-76-bones"
+        (path "/81f60a4c-34bd-4dc8-8830-82f889a01128"
+          (page "5")))))
+  (sheet
+    (at 170 132)
+    (size 84 32)
+    (fields_autoplaced)
+    (stroke
+      (width 0.3)
+      (type solid))
+    (fill
+      (color 255 226 226 1))
+    (uuid "7adbf9cd-1659-4f44-8ed1-c61c6d0c07a5")
+    (property "Sheetname" "Sound and balance"
+      (at 170 131.3 0)
+      (effects
+        (font
+          (size 2 2))
+        (justify left bottom)))
+    (property "Sheetfile" "retro-polygon-76-bones-sound.kicad_sch"
+      (at 170 164.6 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left top)))
+    (instances
+      (project "retro-polygon-76-bones"
+        (path "/81f60a4c-34bd-4dc8-8830-82f889a01128"
+          (page "6")))))
+  (text "Floor: USB-C 5 V, fuse 1.1 A, surge diode, ESD,"
+    (at 38 67.5 0)
+    (effects
+      (font
+        (size 1.6 1.6))
+      (justify left bottom))
+    (uuid "bdf65ecf-0d52-4724-a2f9-4ab695158565"))
+  (text "two buttons for the first program"
+    (at 38 72.7 0)
+    (effects
+      (font
+        (size 1.6 1.6))
+      (justify left bottom))
+    (uuid "7534a0a6-18f1-4020-9f04-03ada3fb7850"))
+  (text "Two feet with 8 solder joints: power, USB, buttons"
+    (at 38 77.9 0)
+    (effects
+      (font
+        (size 1.6 1.6))
+      (justify left bottom))
+    (uuid "eef6dd9c-7544-4613-87ce-d8b6a03f1a86"))
+  (text "Skeleton: AP2112K, 3.3 V"
+    (at 38 83.1 0)
+    (effects
+      (font
+        (size 1.6 1.6))
+      (justify left bottom))
+    (uuid "b5ce7526-a4f2-419f-bf03-ce0bce12956b"))
+  (text "ESP32-S3-WROOM-1-N16R8"
+    (at 173 67.5 0)
+    (effects
+      (font
+        (size 1.6 1.6))
+      (justify left bottom))
+    (uuid "f5e82652-b6f3-4f1c-8a88-a1c8836751ad"))
+  (text "Faces, four voices, game"
+    (at 173 72.7 0)
+    (effects
+      (font
+        (size 1.6 1.6))
+      (justify left bottom))
+    (uuid "4966edde-ccc7-440b-8636-4ad6daf24dc8"))
+  (text "Ten touch inputs"
+    (at 173 77.9 0)
+    (effects
+      (font
+        (size 1.6 1.6))
+      (justify left bottom))
+    (uuid "523c86dc-fd4a-47cf-89d4-e066dc55e93a"))
+  (text "28 contacts from the tongue of the skin"
+    (at 303 67.5 0)
+    (effects
+      (font
+        (size 1.6 1.6))
+      (justify left bottom))
+    (uuid "edfa8f5e-dd56-4cc1-9281-44830e6153d4"))
+  (text "TCA9555 reads 16 taps of one line that runs"
+    (at 303 72.7 0)
+    (effects
+      (font
+        (size 1.6 1.6))
+      (justify left bottom))
+    (uuid "90e4851b-83ed-428b-bd48-8551d238bb78"))
+  (text "along 72 edges: 15 links"
+    (at 303 77.9 0)
+    (effects
+      (font
+        (size 1.6 1.6))
+      (justify left bottom))
+    (uuid "02ce8ec9-cbc7-4d13-a444-e5abcc5241a7"))
+  (text "510 ohm in each touch wire,"
+    (at 303 83.1 0)
+    (effects
+      (font
+        (size 1.6 1.6))
+      (justify left bottom))
+    (uuid "4b8268ec-bb88-41bd-a936-481961d8f150"))
+  (text "1k in each tap"
+    (at 303 88.3 0)
+    (effects
+      (font
+        (size 1.6 1.6))
+      (justify left bottom))
+    (uuid "eb576a57-b479-481a-b951-112aa7fc1c25"))
+  (text "Newhaven NHD-1.5-240240AF-CSXP"
+    (at 303 143.5 0)
+    (effects
+      (font
+        (size 1.6 1.6))
+      (justify left bottom))
+    (uuid "4bb67095-dbdc-4a40-b382-9b7cac776521"))
+  (text "4-wire SPI, light below 12 mA"
+    (at 303 148.7 0)
+    (effects
+      (font
+        (size 1.6 1.6))
+      (justify left bottom))
+    (uuid "5ad3879c-07b6-4bca-a83e-3432ab0eec4f"))
+  (text "MAX98357A, 28 mm speaker, 8 ohm"
+    (at 173 139.5 0)
+    (effects
+      (font
+        (size 1.6 1.6))
+      (justify left bottom))
+    (uuid "3dc67c0d-0cf9-41c1-924c-756e9c00a997"))
+  (text "BMA456: does it stand or lie?"
+    (at 173 144.7 0)
+    (effects
+      (font
+        (size 1.6 1.6))
+      (justify left bottom))
+    (uuid "32485517-9519-4112-b2cc-725d03ac675f"))
+  (polyline
+    (pts
+      (xy 127 78)
+      (xy 170 78))
+    (stroke
+      (width 0.4)
+      (type default))
+    (uuid "220eb87f-e26d-436c-b9cb-c10128cd19e0"))
+  (polyline
+    (pts
+      (xy 167.7489 79.0874)
+      (xy 170 78)
+      (xy 167.7489 76.9126))
+    (stroke
+      (width 0.4)
+      (type default))
+    (uuid "7577af15-7442-46f2-9b92-a778dde0dde6"))
+  (text "3V3, USB"
+    (at 138 76 0)
+    (effects
+      (font
+        (size 1.6 1.6))
+      (justify left bottom))
+    (uuid "7237fb20-0288-4fd1-9644-7566b601a3c6"))
+  (polyline
+    (pts
+      (xy 300 80)
+      (xy 254 80))
+    (stroke
+      (width 0.4)
+      (type default))
+    (uuid "c8df42c8-ceea-4b99-a052-c8f2f243d7d4"))
+  (polyline
+    (pts
+      (xy 256.2511 78.9126)
+      (xy 254 80)
+      (xy 256.2511 81.0874))
+    (stroke
+      (width 0.4)
+      (type default))
+    (uuid "0108012f-f340-465b-90f7-fa7633525132"))
+  (text "10 x touch, I2C"
+    (at 256 78 0)
+    (effects
+      (font
+        (size 1.6 1.6))
+      (justify left bottom))
+    (uuid "b64eb848-d5b5-4151-b08c-7f8f0d20a8e6"))
+  (polyline
+    (pts
+      (xy 254 96)
+      (xy 300 142))
+    (stroke
+      (width 0.4)
+      (type default))
+    (uuid "ebd484a9-8769-4152-a6ad-a180a6f443b0"))
+  (polyline
+    (pts
+      (xy 297.6393 141.1771)
+      (xy 300 142)
+      (xy 299.1771 139.6393))
+    (stroke
+      (width 0.4)
+      (type default))
+    (uuid "8d969f61-c0c4-459c-aa72-b05ded66913f"))
+  (text "SPI"
+    (at 282 120 0)
+    (effects
+      (font
+        (size 1.6 1.6))
+      (justify left bottom))
+    (uuid "0f6b9115-c4af-43bd-87ea-feebba1a17d9"))
+  (polyline
+    (pts
+      (xy 212 100)
+      (xy 212 132))
+    (stroke
+      (width 0.4)
+      (type default))
+    (uuid "18a5327a-6785-4665-ac4f-742b14a374b0"))
+  (polyline
+    (pts
+      (xy 210.9126 129.7489)
+      (xy 212 132)
+      (xy 213.0874 129.7489))
+    (stroke
+      (width 0.4)
+      (type default))
+    (uuid "9e0778ba-15ba-44d5-821e-dfa8a1355bfb"))
+  (text "I2S, I2C"
+    (at 215 118 0)
+    (effects
+      (font
+        (size 1.6 1.6))
+      (justify left bottom))
+    (uuid "5b07f26b-d927-4260-9ee3-d3bbacb65aad"))
+  (text "RETRO POLYGON 76 - skeleton and floor"
+    (at 35 30 0)
+    (effects
+      (font
+        (size 4 4) bold)
+      (justify left bottom))
+    (uuid "1225373b-ae01-41da-afca-c32b0580dced"))
+  (text "A flat circuit board that folds into a low-poly figure. This is the rigid part: skeleton, floor and two ears.  (rev 0.1, 2026-12-28)"
+    (at 35 37 0)
+    (effects
+      (font
+        (size 2 2))
+      (justify left bottom))
+    (uuid "f7babdd8-0875-4090-91a4-4eea1cbd10b2"))
+  (text "Not built, not tested. No warranty."
+    (at 35 196 0)
+    (effects
+      (font
+        (size 1.6 1.6))
+      (justify left bottom))
+    (uuid "19db1b3e-b713-49c2-86b9-ad893b27bd4f"))
+  (text "The skin is a second project: retro-polygon-76-skin. Its 28 contacts meet J6 one to one."
+    (at 35 201.5 0)
+    (effects
+      (font
+        (size 1.6 1.6))
+      (justify left bottom))
+    (uuid "334d25a0-6dfb-40be-a3eb-e0a64685e5fd"))
+  (text "Floor and skeleton are two boards until the feet are soldered. The wires of the floor end in _F: 5V_F is joined to 5V, GND_F to GND, and so on."
+    (at 35 207 0)
+    (effects
+      (font
+        (size 1.6 1.6))
+      (justify left bottom))
+    (uuid "05f17714-7317-4653-9ca8-653294c3688b"))
+  (text "S_T0 to S_T15 are the taps as they come from the skin, E_T0 to E_T15 the same behind 1k. G_x is a golden area, TOUCH_x the same behind 510 ohm."
+    (at 35 212.5 0)
+    (effects
+      (font
+        (size 1.6 1.6))
+      (justify left bottom))
+    (uuid "bd2580a7-4c08-44bd-802a-a2966f024358"))
+  (text "GPIO 3, 45 and 46 have a meaning at reset and stay open."
+    (at 35 218 0)
+    (effects
+      (font
+        (size 1.6 1.6))
+      (justify left bottom))
+    (uuid "88bb063b-ed50-4fe0-b239-60e80c0cf988"))
+  (sheet_instances
+    (path "/"
+      (page "1"))))

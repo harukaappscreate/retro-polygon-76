@@ -1,0 +1,2051 @@
+(kicad_sch
+  (version 20230121)
+  (generator eeschema)
+  (uuid "2ea6a039-f605-4e82-8c2e-fa0af3f03e5f")
+  (paper "A3")
+  (title_block
+    (title "RETRO POLYGON 76 - skeleton and floor - Sound and balance")
+    (date "2026-12-28")
+    (rev "0.1")
+    (company "haruka_apps")
+    (comment 1 "Not built, not tested")
+    (comment 2 "License: MIT (c) 2026 haruka_apps"))
+  (lib_symbols
+    (symbol "PolyParts:MAX98357A"
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "U"
+        (at -8.89 11.43 0)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Value" "MAX98357A"
+        (at 10.16 11.43 0)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Footprint" "PolyParts:TQFN-16-1EP_3x3mm_P0.5mm_EP1.23x1.23mm"
+        (at -1.27 -2.54 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "Datasheet" "https://www.analog.com/media/en/technical-documentation/data-sheets/MAX98357A-MAX98357B.pdf"
+        (at 0 -2.54 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "ki_keywords" "pcm tdm i2s left-justified amplifier audio dac"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "ki_description" "Mono DAC with amplifier, I2S, PCM, TDM, 32-bit, 96khz, 3.2W, TQFP-16"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "ki_fp_filters" "TQFN*3x3mm*P0.5mm*EP1.23x1.23mm*"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (symbol "MAX98357A_1_1"
+        (rectangle
+          (start -10.16 10.16)
+          (end 10.16 -10.16)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type background)))
+        (pin input line
+          (at -12.7 7.62 0)
+          (length 2.54)
+          (name "DIN"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "1"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin output line
+          (at 12.7 5.08 180)
+          (length 2.54)
+          (name "OUTN"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "10"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin passive line
+          (at -2.54 -12.7 90)
+          (length 2.54) hide
+          (name "GND"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "11"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin no_connect line
+          (at 10.16 -5.08 180)
+          (length 2.54) hide
+          (name "NC"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "12"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin no_connect line
+          (at 10.16 -7.62 180)
+          (length 2.54) hide
+          (name "NC"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "13"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin input line
+          (at -12.7 2.54 0)
+          (length 2.54)
+          (name "LRCLK"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "14"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin passive line
+          (at -2.54 -12.7 90)
+          (length 2.54) hide
+          (name "GND"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "15"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin input line
+          (at -12.7 5.08 0)
+          (length 2.54)
+          (name "BCLK"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "16"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin passive line
+          (at 2.54 -12.7 90)
+          (length 2.54)
+          (name "PAD"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "17"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin passive line
+          (at -12.7 -5.08 0)
+          (length 2.54)
+          (name "GAIN_SLOT"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "2"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin power_in line
+          (at -2.54 -12.7 90)
+          (length 2.54)
+          (name "GND"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "3"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin input line
+          (at -12.7 -2.54 0)
+          (length 2.54)
+          (name "~{SD_MODE}"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "4"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin no_connect line
+          (at 10.16 2.54 180)
+          (length 2.54) hide
+          (name "NC"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "5"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin no_connect line
+          (at 10.16 0 180)
+          (length 2.54) hide
+          (name "NC"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "6"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin power_in line
+          (at 0 12.7 270)
+          (length 2.54)
+          (name "VDD"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "7"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin passive line
+          (at 0 12.7 270)
+          (length 2.54) hide
+          (name "VDD"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "8"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin output line
+          (at 12.7 7.62 180)
+          (length 2.54)
+          (name "OUTP"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "9"
+            (effects
+              (font
+                (size 1.27 1.27)))))))
+    (symbol "power:GND"
+      (power)
+      (pin_names
+        (offset 0))
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "#PWR"
+        (at 0 -6.35 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "Value" "GND"
+        (at 0 -3.81 0)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Footprint" ""
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "Datasheet" ""
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "ki_keywords" "global power"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "ki_description" "Power symbol creates a global label with name \"GND\" , ground"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (symbol "GND_0_1"
+        (polyline
+          (pts
+            (xy 0 0)
+            (xy 0 -1.27)
+            (xy 1.27 -1.27)
+            (xy 0 -2.54)
+            (xy -1.27 -1.27)
+            (xy 0 -1.27))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none))))
+      (symbol "GND_1_1"
+        (pin power_in line
+          (at 0 0 270)
+          (length 0) hide
+          (name "GND"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "1"
+            (effects
+              (font
+                (size 1.27 1.27)))))))
+    (symbol "PolyParts:R"
+      (pin_numbers hide)
+      (pin_names
+        (offset 0))
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "R"
+        (at 2.032 0 90)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Value" "R"
+        (at 0 0 90)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Footprint" ""
+        (at -1.778 0 90)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "Datasheet" "~"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "ki_keywords" "R res resistor"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "ki_description" "Resistor"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "ki_fp_filters" "R_*"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (symbol "R_0_1"
+        (rectangle
+          (start -1.016 -2.54)
+          (end 1.016 2.54)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none))))
+      (symbol "R_1_1"
+        (pin passive line
+          (at 0 3.81 270)
+          (length 1.27)
+          (name "~"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "1"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin passive line
+          (at 0 -3.81 90)
+          (length 1.27)
+          (name "~"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "2"
+            (effects
+              (font
+                (size 1.27 1.27)))))))
+    (symbol "PolyParts:C"
+      (pin_numbers hide)
+      (pin_names
+        (offset 0.254))
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "C"
+        (at 0.635 2.54 0)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (justify left)))
+      (property "Value" "C"
+        (at 0.635 -2.54 0)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (justify left)))
+      (property "Footprint" ""
+        (at 0.9652 -3.81 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "Datasheet" "~"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "ki_keywords" "cap capacitor"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "ki_description" "Unpolarized capacitor"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "ki_fp_filters" "C_*"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (symbol "C_0_1"
+        (polyline
+          (pts
+            (xy -2.032 -0.762)
+            (xy 2.032 -0.762))
+          (stroke
+            (width 0.508)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy -2.032 0.762)
+            (xy 2.032 0.762))
+          (stroke
+            (width 0.508)
+            (type default))
+          (fill
+            (type none))))
+      (symbol "C_1_1"
+        (pin passive line
+          (at 0 3.81 270)
+          (length 2.794)
+          (name "~"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "1"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin passive line
+          (at 0 -3.81 90)
+          (length 2.794)
+          (name "~"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "2"
+            (effects
+              (font
+                (size 1.27 1.27)))))))
+    (symbol "PolyParts:Speaker"
+      (pin_names
+        (offset 0) hide)
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "LS"
+        (at 1.27 5.715 0)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (justify right)))
+      (property "Value" "Speaker"
+        (at 1.27 3.81 0)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (justify right)))
+      (property "Footprint" ""
+        (at 0 -5.08 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "Datasheet" "~"
+        (at -0.254 -1.27 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "ki_keywords" "speaker sound"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "ki_description" "Speaker"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (symbol "Speaker_0_0"
+        (rectangle
+          (start -2.54 1.27)
+          (end 1.016 -3.81)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy 1.016 1.27)
+            (xy 3.556 3.81)
+            (xy 3.556 -6.35)
+            (xy 1.016 -3.81))
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none))))
+      (symbol "Speaker_1_1"
+        (pin input line
+          (at -5.08 0 0)
+          (length 2.54)
+          (name "1"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "1"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin input line
+          (at -5.08 -2.54 0)
+          (length 2.54)
+          (name "2"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "2"
+            (effects
+              (font
+                (size 1.27 1.27)))))))
+    (symbol "PolyParts:BMA456"
+      (pin_names
+        (offset 1.016))
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "U"
+        (at -7.62 11.43 0)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Value" "BMA456"
+        (at 7.62 11.43 0)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Footprint" ""
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "Datasheet" "~"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "ki_description" "Acceleration sensor, 3 axes, I2C"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (symbol "BMA456_0_1"
+        (rectangle
+          (start -7.62 10.16)
+          (end 7.62 -10.16)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type background))))
+      (symbol "BMA456_1_1"
+        (pin input line
+          (at -10.16 5.08 0)
+          (length 2.54)
+          (name "SCX"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "12"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin bidirectional line
+          (at -10.16 2.54 0)
+          (length 2.54)
+          (name "SDX"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "2"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin input line
+          (at -10.16 0 0)
+          (length 2.54)
+          (name "SDO"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "1"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin input line
+          (at -10.16 -2.54 0)
+          (length 2.54)
+          (name "CSB"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "10"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin output line
+          (at 10.16 5.08 180)
+          (length 2.54)
+          (name "INT1"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "5"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin output line
+          (at 10.16 2.54 180)
+          (length 2.54)
+          (name "INT2"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "6"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin bidirectional line
+          (at 10.16 -2.54 180)
+          (length 2.54)
+          (name "ASDA"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "4"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin output line
+          (at 10.16 -5.08 180)
+          (length 2.54)
+          (name "ASCL"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "11"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin power_in line
+          (at -2.54 12.7 270)
+          (length 2.54)
+          (name "VDD"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "7"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin power_in line
+          (at 2.54 12.7 270)
+          (length 2.54)
+          (name "VDDIO"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "3"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin power_in line
+          (at -2.54 -12.7 90)
+          (length 2.54)
+          (name "GND"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "9"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin power_in line
+          (at 2.54 -12.7 90)
+          (length 2.54)
+          (name "GNDIO"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "8"
+            (effects
+              (font
+                (size 1.27 1.27))))))))
+  (text "Class D amplifier. GAIN to 5 V = 6 dB, SD_MODE low = off (10k, and 100k inside the chip)"
+    (at 24.86 35.48 0)
+    (effects
+      (font
+        (size 1.6 1.6) bold)
+      (justify left bottom))
+    (uuid "fb2d0b09-d3b8-48c7-91bc-4e381207705a"))
+  (polyline
+    (pts
+      (xy 22.86 30.48)
+      (xy 184.86 30.48)
+      (xy 184.86 95.28)
+      (xy 22.86 95.28)
+      (xy 22.86 30.48))
+    (stroke
+      (width 0.15)
+      (type dash))
+    (uuid "edc4f9da-6cd6-4172-bbbf-aea8452ae930"))
+  (text "Speaker, 28 mm, 8 ohm: glued on the back, its two wires are soldered to these pads"
+    (at 24.86 104.28 0)
+    (effects
+      (font
+        (size 1.6 1.6) bold)
+      (justify left bottom))
+    (uuid "51068084-5a76-424d-a7cc-245ec5aa87c3"))
+  (polyline
+    (pts
+      (xy 22.86 99.28)
+      (xy 174.36 99.28)
+      (xy 174.36 130.44)
+      (xy 22.86 130.44)
+      (xy 22.86 99.28))
+    (stroke
+      (width 0.15)
+      (type dash))
+    (uuid "181dcdc5-39f3-4a0c-b47e-3ba06a73fc82"))
+  (text "Balance: which way is down. I2C address 0x18"
+    (at 24.86 139.44 0)
+    (effects
+      (font
+        (size 1.6 1.6) bold)
+      (justify left bottom))
+    (uuid "6f5a7652-8157-4ad3-93f0-ad0048a84040"))
+  (polyline
+    (pts
+      (xy 22.86 134.44)
+      (xy 119.008 134.44)
+      (xy 119.008 195.34)
+      (xy 22.86 195.34)
+      (xy 22.86 134.44))
+    (stroke
+      (width 0.15)
+      (type dash))
+    (uuid "f437d0ec-7d2f-49ac-82a6-e6ba0e3adc27"))
+  (symbol
+    (lib_id "PolyParts:MAX98357A")
+    (at 58.42 68.58 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "4b0bc741-9fa2-4a34-94eb-1947cf2b444b")
+    (property "Reference" "U5"
+      (at 48.26 56.88 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "MAX98357AETE+T"
+      (at 63.42 81.78 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "PolyParts:TQFN-16-1EP_3x3mm_P0.5mm_EP1.23x1.23mm"
+      (at 58.42 68.58 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 58.42 68.58 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "MPN" "MAX98357AETE+T"
+      (at 58.42 68.58 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "32de9155-afec-4798-919a-02a54d948876"))
+    (pin "10"
+      (uuid "77f8777b-c00c-49b7-9f20-f40a498c37f8"))
+    (pin "11"
+      (uuid "e59f0d42-aedd-4e57-a273-c24d0ad7fadb"))
+    (pin "12"
+      (uuid "a56b2b61-b934-48be-b15b-32404dac2f22"))
+    (pin "13"
+      (uuid "b71e8e97-7ba0-4b6e-848c-c6bec366ce5d"))
+    (pin "14"
+      (uuid "cb72416f-f893-49a2-b3b4-2e7704126eda"))
+    (pin "15"
+      (uuid "e7e3c636-ee04-4ec4-8a85-7385b69b05ba"))
+    (pin "16"
+      (uuid "0e23a5d3-df02-4772-8427-e3d8fd57e488"))
+    (pin "17"
+      (uuid "181c8d90-3621-45b1-a778-f2f6e3635fa3"))
+    (pin "2"
+      (uuid "89c9a443-e5e5-4231-949c-d85d254c2055"))
+    (pin "3"
+      (uuid "7625b979-f48c-4483-b5fa-74da5fe73cf3"))
+    (pin "4"
+      (uuid "9b85c6d5-1ff2-421b-9c3d-f265e4a51cd6"))
+    (pin "5"
+      (uuid "929358f7-4930-4ce4-8d79-d7abd82c1400"))
+    (pin "6"
+      (uuid "4ad54b66-da18-453d-ab19-86b708919345"))
+    (pin "7"
+      (uuid "7ef8e624-81a0-4c6a-9e48-63e3091345d2"))
+    (pin "8"
+      (uuid "6b6ee101-674e-4d4e-a373-878b22e64b41"))
+    (pin "9"
+      (uuid "d4cf15cf-025c-4f18-86af-51eac64ab6b6"))
+    (instances
+      (project "retro-polygon-76-bones"
+        (path "/81f60a4c-34bd-4dc8-8830-82f889a01128/7adbf9cd-1659-4f44-8ed1-c61c6d0c07a5"
+          (reference "U5")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 45.72 60.96)
+      (xy 43.18 60.96))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "d2084089-9c6e-444c-b8c1-8b76d394f9f4"))
+  (global_label "I2S_DIN"
+    (shape bidirectional)
+    (at 43.18 60.96 180)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right))
+    (uuid "fbf7c543-3d5d-4761-b9dc-ff138a437038")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 43.18 60.96 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify right) hide)))
+  (wire
+    (pts
+      (xy 71.12 63.5)
+      (xy 73.66 63.5))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "e7a4abd9-43ad-47a2-8b22-46869faa00fb"))
+  (label "SPK_N"
+    (at 73.66 63.5 0)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left bottom))
+    (uuid "ee5f7d1c-297d-4db7-942e-a1f59b2ba3a6"))
+  (wire
+    (pts
+      (xy 55.88 81.28)
+      (xy 55.88 83.82))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "fc5436b4-6d09-4a5f-906f-a693a8828b5d"))
+  (symbol
+    (lib_id "power:GND")
+    (at 55.88 83.82 0)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (dnp no)
+    (uuid "30b4ac86-6ad7-4135-b47c-db2ee4536d96")
+    (property "Reference" "#PWR_SOUND_01"
+      (at 55.88 89.82 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Value" "GND"
+      (at 55.88 87.62 0)
+      (effects
+        (font
+          (size 1 1)) hide))
+    (property "Footprint" ""
+      (at 55.88 83.82 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" ""
+      (at 55.88 83.82 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "3e2b8e1c-c912-4d18-9d19-2257267f4096"))
+    (instances
+      (project "retro-polygon-76-bones"
+        (path "/81f60a4c-34bd-4dc8-8830-82f889a01128/7adbf9cd-1659-4f44-8ed1-c61c6d0c07a5"
+          (reference "#PWR_SOUND_01")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 45.72 66.04)
+      (xy 43.18 66.04))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "e837ead5-7202-44f5-a06f-227abd80bd01"))
+  (global_label "I2S_LRC"
+    (shape bidirectional)
+    (at 43.18 66.04 180)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right))
+    (uuid "a7e8cf24-744c-4e54-924b-f7e5cbb7b235")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 43.18 66.04 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify right) hide)))
+  (wire
+    (pts
+      (xy 45.72 63.5)
+      (xy 43.18 63.5))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "7458fe64-7e2d-455e-a9e7-69287a617426"))
+  (global_label "I2S_BCLK"
+    (shape bidirectional)
+    (at 43.18 63.5 180)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right))
+    (uuid "5d594612-6235-4287-b372-1f9b141de0ab")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 43.18 63.5 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify right) hide)))
+  (wire
+    (pts
+      (xy 60.96 81.28)
+      (xy 60.96 83.82))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "04014dd9-7eac-4422-a961-f7684e29c29a"))
+  (symbol
+    (lib_id "power:GND")
+    (at 60.96 83.82 0)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (dnp no)
+    (uuid "b5a4d907-ec2d-4ab5-826d-e748d3619513")
+    (property "Reference" "#PWR_SOUND_02"
+      (at 60.96 89.82 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Value" "GND"
+      (at 60.96 87.62 0)
+      (effects
+        (font
+          (size 1 1)) hide))
+    (property "Footprint" ""
+      (at 60.96 83.82 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" ""
+      (at 60.96 83.82 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "183f7005-4476-4a1b-a19e-78fc08c0b190"))
+    (instances
+      (project "retro-polygon-76-bones"
+        (path "/81f60a4c-34bd-4dc8-8830-82f889a01128/7adbf9cd-1659-4f44-8ed1-c61c6d0c07a5"
+          (reference "#PWR_SOUND_02")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 45.72 73.66)
+      (xy 43.18 73.66))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "363288ee-a49a-49de-932f-f3ab6f89a855"))
+  (global_label "5V"
+    (shape bidirectional)
+    (at 43.18 73.66 180)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right))
+    (uuid "d1a3fc64-dfde-4b31-b992-596e80537611")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 43.18 73.66 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify right) hide)))
+  (wire
+    (pts
+      (xy 45.72 71.12)
+      (xy 43.18 71.12))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "77280725-3a02-4472-bfe5-c05511ea39f1"))
+  (global_label "AMP_EN"
+    (shape bidirectional)
+    (at 43.18 71.12 180)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right))
+    (uuid "38893e93-8e07-4e2d-bed7-47f6ddcd9ff3")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 43.18 71.12 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify right) hide)))
+  (wire
+    (pts
+      (xy 58.42 55.88)
+      (xy 58.42 53.34))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "37abb2f0-62dd-4ee4-9175-48087c92c0fb"))
+  (global_label "5V"
+    (shape bidirectional)
+    (at 58.42 53.34 90)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left))
+    (uuid "3c7f88df-a980-4832-a6cf-84960ac09f84")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 58.42 53.34 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left) hide)))
+  (wire
+    (pts
+      (xy 71.12 60.96)
+      (xy 73.66 60.96))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "edbc1ab8-d25f-4617-a7b1-1cf9696aa191"))
+  (label "SPK_P"
+    (at 73.66 60.96 0)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left bottom))
+    (uuid "8e16b6c1-7ebe-4178-b9c9-5776b7cbd7c8"))
+  (symbol
+    (lib_id "PolyParts:R")
+    (at 95.25 59.69 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "78ed55ff-f5b4-43af-8c40-246579dac81a")
+    (property "Reference" "R22"
+      (at 97.536 54.61 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "10k"
+      (at 97.536 66.04 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "PolyParts:R_0603_1608Metric"
+      (at 95.25 59.69 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 95.25 59.69 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "MPN" "RC0603FR-0710KL"
+      (at 95.25 59.69 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "aacdaf5a-486a-4611-ad33-dd308179c6a8"))
+    (pin "2"
+      (uuid "4f9288a3-32fc-4b59-8322-b8b063e55426"))
+    (instances
+      (project "retro-polygon-76-bones"
+        (path "/81f60a4c-34bd-4dc8-8830-82f889a01128/7adbf9cd-1659-4f44-8ed1-c61c6d0c07a5"
+          (reference "R22")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 95.25 55.88)
+      (xy 95.25 53.34))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "0fc84de1-b171-41d2-8b60-53714705d12f"))
+  (global_label "AMP_EN"
+    (shape bidirectional)
+    (at 95.25 53.34 90)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left))
+    (uuid "68214864-f885-4433-9436-cdbaecc79ed0")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 95.25 53.34 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left) hide)))
+  (wire
+    (pts
+      (xy 95.25 63.5)
+      (xy 95.25 66.04))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "ed32347b-834d-44f5-b785-75ccca28e95e"))
+  (symbol
+    (lib_id "power:GND")
+    (at 95.25 66.04 0)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (dnp no)
+    (uuid "84a3a0ca-88d8-4b35-a608-fab55c35207c")
+    (property "Reference" "#PWR_SOUND_03"
+      (at 95.25 72.04 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Value" "GND"
+      (at 95.25 69.84 0)
+      (effects
+        (font
+          (size 1 1)) hide))
+    (property "Footprint" ""
+      (at 95.25 66.04 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" ""
+      (at 95.25 66.04 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "7bd7a900-2d25-428d-b294-57a51d08fd33"))
+    (instances
+      (project "retro-polygon-76-bones"
+        (path "/81f60a4c-34bd-4dc8-8830-82f889a01128/7adbf9cd-1659-4f44-8ed1-c61c6d0c07a5"
+          (reference "#PWR_SOUND_03")
+          (unit 1)))))
+  (symbol
+    (lib_id "PolyParts:C")
+    (at 113.03 59.69 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "beba4369-8b4b-4823-a21c-8e2b80b19263")
+    (property "Reference" "C11"
+      (at 116.332 54.61 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "10u 10V"
+      (at 116.332 66.04 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "PolyParts:C_0805_2012Metric"
+      (at 113.03 59.69 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 113.03 59.69 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "MPN" "CC0805KRX5R6BB106"
+      (at 113.03 59.69 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "d98acbf2-821f-4a9b-8112-50120f109990"))
+    (pin "2"
+      (uuid "705d6e36-abce-42ab-87c3-5f53b6746b00"))
+    (instances
+      (project "retro-polygon-76-bones"
+        (path "/81f60a4c-34bd-4dc8-8830-82f889a01128/7adbf9cd-1659-4f44-8ed1-c61c6d0c07a5"
+          (reference "C11")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 113.03 55.88)
+      (xy 113.03 53.34))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "c150c2a2-b248-42b1-a66e-b8feca980c83"))
+  (global_label "5V"
+    (shape bidirectional)
+    (at 113.03 53.34 90)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left))
+    (uuid "5c5cacb4-6971-4f17-83da-76e0c6df5b6b")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 113.03 53.34 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left) hide)))
+  (wire
+    (pts
+      (xy 113.03 63.5)
+      (xy 113.03 66.04))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "e12f073a-afe6-4694-9177-e08330cf70cb"))
+  (symbol
+    (lib_id "power:GND")
+    (at 113.03 66.04 0)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (dnp no)
+    (uuid "fcf7b4bb-a0be-4e94-912d-aeb52893df87")
+    (property "Reference" "#PWR_SOUND_04"
+      (at 113.03 72.04 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Value" "GND"
+      (at 113.03 69.84 0)
+      (effects
+        (font
+          (size 1 1)) hide))
+    (property "Footprint" ""
+      (at 113.03 66.04 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" ""
+      (at 113.03 66.04 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "6996d700-f786-4290-9913-389c07dc7194"))
+    (instances
+      (project "retro-polygon-76-bones"
+        (path "/81f60a4c-34bd-4dc8-8830-82f889a01128/7adbf9cd-1659-4f44-8ed1-c61c6d0c07a5"
+          (reference "#PWR_SOUND_04")
+          (unit 1)))))
+  (symbol
+    (lib_id "PolyParts:C")
+    (at 135.89 59.69 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "8ea8db32-086c-450b-92ad-8293316b0361")
+    (property "Reference" "C12"
+      (at 139.192 54.61 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "100n"
+      (at 139.192 66.04 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "PolyParts:C_0603_1608Metric"
+      (at 135.89 59.69 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 135.89 59.69 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "MPN" "C0603C104K4RACTU"
+      (at 135.89 59.69 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "49efbb18-09de-4bfc-93a0-5c513b3e8276"))
+    (pin "2"
+      (uuid "804333fc-261b-4826-b2fb-cf01ede59ee6"))
+    (instances
+      (project "retro-polygon-76-bones"
+        (path "/81f60a4c-34bd-4dc8-8830-82f889a01128/7adbf9cd-1659-4f44-8ed1-c61c6d0c07a5"
+          (reference "C12")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 135.89 55.88)
+      (xy 135.89 53.34))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "4e2eae9d-e698-4b85-aaad-40dadb62477a"))
+  (global_label "5V"
+    (shape bidirectional)
+    (at 135.89 53.34 90)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left))
+    (uuid "f012e792-acd3-410e-84ed-e74b2d9f11dc")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 135.89 53.34 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left) hide)))
+  (wire
+    (pts
+      (xy 135.89 63.5)
+      (xy 135.89 66.04))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "45bcf7c6-a4c0-4b3e-beb1-edd40d3c3a61"))
+  (symbol
+    (lib_id "power:GND")
+    (at 135.89 66.04 0)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (dnp no)
+    (uuid "b05f0751-1ca1-4e9b-80a2-6dd2006e8e0b")
+    (property "Reference" "#PWR_SOUND_05"
+      (at 135.89 72.04 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Value" "GND"
+      (at 135.89 69.84 0)
+      (effects
+        (font
+          (size 1 1)) hide))
+    (property "Footprint" ""
+      (at 135.89 66.04 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" ""
+      (at 135.89 66.04 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "0b5e4acb-7fbe-41a8-8180-ac63825b9d9f"))
+    (instances
+      (project "retro-polygon-76-bones"
+        (path "/81f60a4c-34bd-4dc8-8830-82f889a01128/7adbf9cd-1659-4f44-8ed1-c61c6d0c07a5"
+          (reference "#PWR_SOUND_05")
+          (unit 1)))))
+  (symbol
+    (lib_id "PolyParts:Speaker")
+    (at 46.99 116.84 0)
+    (unit 1)
+    (in_bom no)
+    (on_board yes)
+    (dnp no)
+    (uuid "264c33b5-ace8-4e63-a1dd-569b73f0cd54")
+    (property "Reference" "LS1"
+      (at 51.816 111.76 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "8R 2W, on wires"
+      (at 51.816 125.73 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "PolyParts:Speaker_Pads"
+      (at 46.99 116.84 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 46.99 116.84 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "9d61229f-edde-4419-ba1f-5fd7ec133ff0"))
+    (pin "2"
+      (uuid "8158e68d-ab1a-4313-8484-b2c3888759f7"))
+    (instances
+      (project "retro-polygon-76-bones"
+        (path "/81f60a4c-34bd-4dc8-8830-82f889a01128/7adbf9cd-1659-4f44-8ed1-c61c6d0c07a5"
+          (reference "LS1")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 41.91 116.84)
+      (xy 39.37 116.84))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "2b7c85ca-05bb-408d-99f5-5bed3d054265"))
+  (label "SPK_P"
+    (at 39.37 116.84 180)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right bottom))
+    (uuid "f9e61601-fae9-4bfc-ab6e-b506aa65d340"))
+  (wire
+    (pts
+      (xy 41.91 119.38)
+      (xy 39.37 119.38))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "33b427ab-82c2-4e19-a7dd-0d701a9b1515"))
+  (label "SPK_N"
+    (at 39.37 119.38 180)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right bottom))
+    (uuid "3fbbf823-b8d2-4465-9327-bc7027cfad81"))
+  (symbol
+    (lib_id "PolyParts:BMA456")
+    (at 54.61 168.91 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "e247fcc4-b918-4c0d-8e4e-dbe78f544d05")
+    (property "Reference" "U6"
+      (at 46.99 157.21 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "BMA456"
+      (at 59.61 182.11 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "PolyParts:Bosch_LGA-12_2x2mm_P0.5mm"
+      (at 54.61 168.91 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 54.61 168.91 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "MPN" "BMA456"
+      (at 54.61 168.91 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "12"
+      (uuid "ee3a32d1-d9b4-4f0b-9b00-83a61314b8b9"))
+    (pin "2"
+      (uuid "7bc2a7d0-9a1e-4946-8723-579813b5bfc1"))
+    (pin "1"
+      (uuid "bce00dc6-74d1-45d1-8beb-d118cb7afc90"))
+    (pin "10"
+      (uuid "bc745db7-0e1b-4432-9657-b98686875db6"))
+    (pin "5"
+      (uuid "16272256-7de0-4484-bdac-1dbe5035ebfb"))
+    (pin "6"
+      (uuid "b999bd42-1d43-45e8-894a-3baa61fe0e33"))
+    (pin "4"
+      (uuid "bd199348-1833-4438-bdbe-155c7dc25014"))
+    (pin "11"
+      (uuid "7fc9bf79-88c7-435d-836d-4bb2a234f2fe"))
+    (pin "7"
+      (uuid "9c5d93c4-5791-4137-b4fd-041cb031b48b"))
+    (pin "3"
+      (uuid "a97b5b8f-dbb0-4928-9937-1c142e8edd13"))
+    (pin "9"
+      (uuid "c05f244a-9bb6-457f-88ad-0b1ac190d6a0"))
+    (pin "8"
+      (uuid "6acbc663-8e1e-477c-a945-7f28fb5d280c"))
+    (instances
+      (project "retro-polygon-76-bones"
+        (path "/81f60a4c-34bd-4dc8-8830-82f889a01128/7adbf9cd-1659-4f44-8ed1-c61c6d0c07a5"
+          (reference "U6")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 44.45 163.83)
+      (xy 41.91 163.83))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "3d5d505a-2ed3-4678-8b68-c8163c0ea466"))
+  (global_label "I2C_SCL"
+    (shape bidirectional)
+    (at 41.91 163.83 180)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right))
+    (uuid "c3dbbec9-d386-4a1a-a858-0bb4103d8267")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 41.91 163.83 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify right) hide)))
+  (wire
+    (pts
+      (xy 44.45 166.37)
+      (xy 41.91 166.37))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "d618e485-2d3b-48f1-9caf-5964d33f2f58"))
+  (global_label "I2C_SDA"
+    (shape bidirectional)
+    (at 41.91 166.37 180)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right))
+    (uuid "c5be79af-db43-4d54-bf7b-05f1e5a8da14")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 41.91 166.37 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify right) hide)))
+  (wire
+    (pts
+      (xy 44.45 168.91)
+      (xy 41.91 168.91))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "f3ec3970-fa01-49da-9ae7-fd8bcd0980c2"))
+  (symbol
+    (lib_id "power:GND")
+    (at 41.91 168.91 270)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (dnp no)
+    (uuid "d775d72a-4a99-4b40-9760-2ccbc5f07bdc")
+    (property "Reference" "#PWR_SOUND_06"
+      (at 41.91 174.91 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Value" "GND"
+      (at 41.91 172.71 0)
+      (effects
+        (font
+          (size 1 1)) hide))
+    (property "Footprint" ""
+      (at 41.91 168.91 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" ""
+      (at 41.91 168.91 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "78e1aa41-b741-4df4-b4b3-ffcf8829349e"))
+    (instances
+      (project "retro-polygon-76-bones"
+        (path "/81f60a4c-34bd-4dc8-8830-82f889a01128/7adbf9cd-1659-4f44-8ed1-c61c6d0c07a5"
+          (reference "#PWR_SOUND_06")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 44.45 171.45)
+      (xy 41.91 171.45))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "7e217edd-7e8a-4990-a861-d96d44165c0b"))
+  (global_label "3V3"
+    (shape bidirectional)
+    (at 41.91 171.45 180)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right))
+    (uuid "a195db4c-28f1-4ed3-90f1-c9bce8069bb9")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 41.91 171.45 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify right) hide)))
+  (no_connect
+    (at 64.77 163.83)
+    (uuid "d1f414d1-0789-488e-8032-417f829c1cc5"))
+  (no_connect
+    (at 64.77 166.37)
+    (uuid "8b9fbf80-d839-408b-8d84-747d145184b3"))
+  (no_connect
+    (at 64.77 171.45)
+    (uuid "2a254582-384c-4c78-bc7b-3908e75235fb"))
+  (no_connect
+    (at 64.77 173.99)
+    (uuid "8c450c2a-0330-4b64-a9cd-04289f5ce0bb"))
+  (wire
+    (pts
+      (xy 52.07 156.21)
+      (xy 52.07 153.67))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "feec6fbd-f773-46d5-a9c5-c95b2d29094d"))
+  (global_label "3V3"
+    (shape bidirectional)
+    (at 52.07 153.67 90)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left))
+    (uuid "55051abe-fdd7-49e1-930f-35c5ecaa49c1")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 52.07 153.67 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left) hide)))
+  (wire
+    (pts
+      (xy 57.15 156.21)
+      (xy 57.15 153.67))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "aca64ae8-4eb5-481f-80f0-8a5796f6c375"))
+  (global_label "3V3"
+    (shape bidirectional)
+    (at 57.15 153.67 90)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left))
+    (uuid "3e351623-3383-4d40-8ee6-6da371f91c44")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 57.15 153.67 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left) hide)))
+  (wire
+    (pts
+      (xy 52.07 181.61)
+      (xy 52.07 184.15))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "68c7098c-c60b-4ac4-b845-9aa1d95b1633"))
+  (symbol
+    (lib_id "power:GND")
+    (at 52.07 184.15 0)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (dnp no)
+    (uuid "ea99d809-5877-408b-8aa3-190b3db54534")
+    (property "Reference" "#PWR_SOUND_07"
+      (at 52.07 190.15 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Value" "GND"
+      (at 52.07 187.95 0)
+      (effects
+        (font
+          (size 1 1)) hide))
+    (property "Footprint" ""
+      (at 52.07 184.15 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" ""
+      (at 52.07 184.15 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "78c600c4-03b6-4c38-84a8-6f786f7711ac"))
+    (instances
+      (project "retro-polygon-76-bones"
+        (path "/81f60a4c-34bd-4dc8-8830-82f889a01128/7adbf9cd-1659-4f44-8ed1-c61c6d0c07a5"
+          (reference "#PWR_SOUND_07")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 57.15 181.61)
+      (xy 57.15 184.15))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "8a1d67be-afa4-46d0-b26a-6d881468934e"))
+  (symbol
+    (lib_id "power:GND")
+    (at 57.15 184.15 0)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (dnp no)
+    (uuid "dd5045d8-d43b-455e-9a09-9155280d2e3d")
+    (property "Reference" "#PWR_SOUND_08"
+      (at 57.15 190.15 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Value" "GND"
+      (at 57.15 187.95 0)
+      (effects
+        (font
+          (size 1 1)) hide))
+    (property "Footprint" ""
+      (at 57.15 184.15 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" ""
+      (at 57.15 184.15 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "1275a6d8-2fb5-4a28-9510-b5fae5ad8f63"))
+    (instances
+      (project "retro-polygon-76-bones"
+        (path "/81f60a4c-34bd-4dc8-8830-82f889a01128/7adbf9cd-1659-4f44-8ed1-c61c6d0c07a5"
+          (reference "#PWR_SOUND_08")
+          (unit 1)))))
+  (symbol
+    (lib_id "PolyParts:C")
+    (at 83.82 160.02 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "dae5b627-e25e-4b0f-ac80-405ec8d601c7")
+    (property "Reference" "C13"
+      (at 87.122 154.94 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "100n"
+      (at 87.122 166.37 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "PolyParts:C_0603_1608Metric"
+      (at 83.82 160.02 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 83.82 160.02 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "MPN" "C0603C104K4RACTU"
+      (at 83.82 160.02 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "a41e02a1-e6b2-4429-95c3-1fe8fa5b7fa7"))
+    (pin "2"
+      (uuid "016e1115-ae4d-461e-8441-8ba967fa37fe"))
+    (instances
+      (project "retro-polygon-76-bones"
+        (path "/81f60a4c-34bd-4dc8-8830-82f889a01128/7adbf9cd-1659-4f44-8ed1-c61c6d0c07a5"
+          (reference "C13")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 83.82 156.21)
+      (xy 83.82 153.67))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "d0d28937-ed62-4b31-9e9a-571b3f4b96b6"))
+  (global_label "3V3"
+    (shape bidirectional)
+    (at 83.82 153.67 90)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left))
+    (uuid "945a3875-4e5c-4b36-a859-53965f977842")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 83.82 153.67 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left) hide)))
+  (wire
+    (pts
+      (xy 83.82 163.83)
+      (xy 83.82 166.37))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "f8112e84-af6a-48e2-8678-415f1f1d4279"))
+  (symbol
+    (lib_id "power:GND")
+    (at 83.82 166.37 0)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (dnp no)
+    (uuid "9ab0c4ae-436b-416f-821e-bb1ab11b554e")
+    (property "Reference" "#PWR_SOUND_09"
+      (at 83.82 172.37 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Value" "GND"
+      (at 83.82 170.17 0)
+      (effects
+        (font
+          (size 1 1)) hide))
+    (property "Footprint" ""
+      (at 83.82 166.37 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" ""
+      (at 83.82 166.37 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "cca1dbc5-7dae-46ac-97d2-34e0d10096a5"))
+    (instances
+      (project "retro-polygon-76-bones"
+        (path "/81f60a4c-34bd-4dc8-8830-82f889a01128/7adbf9cd-1659-4f44-8ed1-c61c6d0c07a5"
+          (reference "#PWR_SOUND_09")
+          (unit 1)))))
+  (symbol
+    (lib_id "PolyParts:C")
+    (at 102.87 160.02 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "eda49525-0b12-4d07-9b7e-79bbc79891eb")
+    (property "Reference" "C14"
+      (at 106.172 154.94 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "100n"
+      (at 106.172 166.37 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "PolyParts:C_0603_1608Metric"
+      (at 102.87 160.02 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 102.87 160.02 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "MPN" "C0603C104K4RACTU"
+      (at 102.87 160.02 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "fb143ee0-5052-42c0-9f4e-1972064c167a"))
+    (pin "2"
+      (uuid "abb41cf0-995a-4577-81a9-4d39d7c5fe76"))
+    (instances
+      (project "retro-polygon-76-bones"
+        (path "/81f60a4c-34bd-4dc8-8830-82f889a01128/7adbf9cd-1659-4f44-8ed1-c61c6d0c07a5"
+          (reference "C14")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 102.87 156.21)
+      (xy 102.87 153.67))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "3fb58cee-dc4c-4ee2-9ed9-3ffe95b42665"))
+  (global_label "3V3"
+    (shape bidirectional)
+    (at 102.87 153.67 90)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left))
+    (uuid "197cffcb-0738-4be5-b1e0-d18274da266e")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 102.87 153.67 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left) hide)))
+  (wire
+    (pts
+      (xy 102.87 163.83)
+      (xy 102.87 166.37))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "10faa40d-8b6b-4947-898a-ca4101ed6887"))
+  (symbol
+    (lib_id "power:GND")
+    (at 102.87 166.37 0)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (dnp no)
+    (uuid "51828615-97c5-4301-a36b-71c15e0af6bd")
+    (property "Reference" "#PWR_SOUND_10"
+      (at 102.87 172.37 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Value" "GND"
+      (at 102.87 170.17 0)
+      (effects
+        (font
+          (size 1 1)) hide))
+    (property "Footprint" ""
+      (at 102.87 166.37 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" ""
+      (at 102.87 166.37 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "7f49b1cc-5213-4c85-a2a0-faa555e286e2"))
+    (instances
+      (project "retro-polygon-76-bones"
+        (path "/81f60a4c-34bd-4dc8-8830-82f889a01128/7adbf9cd-1659-4f44-8ed1-c61c6d0c07a5"
+          (reference "#PWR_SOUND_10")
+          (unit 1)))))
+  (text "Amplifier, speaker, acceleration sensor"
+    (at 22.86 22.86 0)
+    (effects
+      (font
+        (size 2.2 2.2) bold)
+      (justify left bottom))
+    (uuid "6ffb4e87-1bd5-419c-88b0-58c196a972fb")))

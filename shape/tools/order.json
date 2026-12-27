@@ -1,0 +1,302 @@
+[
+{
+"faces": [
+"jaw_fc_R",
+"jaw_fc_L"
+],
+"hits": 0
+},
+{
+"faces": [
+"crotch"
+],
+"hits": 0
+},
+{
+"faces": [
+"glove_under_R",
+"glove_under_L"
+],
+"hits": 0
+},
+{
+"faces": [
+"underjaw_R",
+"underjaw_L"
+],
+"hits": 0
+},
+{
+"faces": [
+"shoulder_R",
+"shoulder_L"
+],
+"hits": 0
+},
+{
+"faces": [
+"glove_top_R",
+"glove_top_L"
+],
+"hits": 0
+},
+{
+"faces": [
+"tip_R",
+"tip_L"
+],
+"hits": 0
+},
+{
+"faces": [
+"face_front"
+],
+"hits": 0
+},
+{
+"faces": [
+"top"
+],
+"hits": 0
+},
+{
+"faces": [
+"crown_back"
+],
+"hits": 0
+},
+{
+"faces": [
+"face_back"
+],
+"hits": 0
+},
+{
+"faces": [
+"jaw_back"
+],
+"hits": 0
+},
+{
+"faces": [
+"occiput"
+],
+"hits": 0
+},
+{
+"faces": [
+"nape"
+],
+"hits": 0
+},
+{
+"faces": [
+"crown_front"
+],
+"hits": 0
+},
+{
+"faces": [
+"glove_front_R",
+"glove_front_L"
+],
+"hits": 0
+},
+{
+"faces": [
+"sleeve_front_R",
+"sleeve_front_L"
+],
+"hits": 0
+},
+{
+"faces": [
+"shin_front_R",
+"shin_front_L"
+],
+"hits": 0
+},
+{
+"faces": [
+"shin_in_R",
+"shin_in_L"
+],
+"hits": 0
+},
+{
+"faces": [
+"shin_back_R",
+"shin_back_L"
+],
+"hits": 0
+},
+{
+"faces": [
+"boot_front_R",
+"boot_front_L"
+],
+"hits": 0
+},
+{
+"faces": [
+"boot_in_R",
+"boot_in_L"
+],
+"hits": 0
+},
+{
+"faces": [
+"boot_back_R",
+"boot_back_L"
+],
+"hits": 0
+},
+{
+"faces": [
+"sole_R",
+"sole_L"
+],
+"hits": 0
+},
+{
+"faces": [
+"boot_out_R",
+"boot_out_L"
+],
+"hits": 0
+},
+{
+"faces": [
+"face_fc_R",
+"face_fc_L"
+],
+"hits": 0
+},
+{
+"faces": [
+"sleeve_under_R",
+"sleeve_under_L"
+],
+"hits": 0
+},
+{
+"faces": [
+"crown_fc_R",
+"crown_fc_L"
+],
+"hits": 0
+},
+{
+"faces": [
+"crown_side_R",
+"crown_side_L"
+],
+"hits": 0
+},
+{
+"faces": [
+"face_side_R",
+"face_side_L"
+],
+"hits": 0
+},
+{
+"faces": [
+"jaw_bc_R",
+"jaw_bc_L"
+],
+"hits": 0
+},
+{
+"faces": [
+"crown_bc_R",
+"crown_bc_L"
+],
+"hits": 0
+},
+{
+"faces": [
+"face_bc_R",
+"face_bc_L"
+],
+"hits": 0
+},
+{
+"faces": [
+"sleeve_top_R",
+"sleeve_top_L"
+],
+"hits": 0
+},
+{
+"faces": [
+"jaw_side_R",
+"jaw_side_L"
+],
+"hits": 0
+},
+{
+"faces": [
+"shin_out_R",
+"shin_out_L"
+],
+"hits": 0
+},
+{
+"faces": [
+"flank_R",
+"flank_L"
+],
+"hits": 0
+},
+{
+"faces": [
+"glove_back_R",
+"glove_back_L"
+],
+"hits": 0
+},
+{
+"faces": [
+"sleeve_back_R",
+"sleeve_back_L"
+],
+"hits": 0
+},
+{
+"faces": [
+"collar"
+],
+"hits": 0
+},
+{
+"faces": [
+"belly"
+],
+"hits": 0
+},
+{
+"faces": [
+"chest"
+],
+"hits": 0
+},
+{
+"faces": [
+"chin"
+],
+"hits": 0
+},
+{
+"faces": [
+"jaw_front"
+],
+"hits": 0
+},
+{
+"faces": [
+"upback"
+],
+"hits": 0
+}
+]

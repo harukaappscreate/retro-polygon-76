@@ -1,0 +1,51 @@
+{
+ "note": "made by hardware/tools/design.py: the firmware and the schematic use it. tap[i] sits at input i of the TCA9555 (P00..P07, P10..P17)",
+ "tap": [
+  "T0",
+  "T15",
+  "T14",
+  "T13",
+  "T12",
+  "T11",
+  "T10",
+  "T9",
+  "T8",
+  "T7",
+  "T6",
+  "T5",
+  "T4",
+  "T3",
+  "T2",
+  "T1"
+ ],
+ "touch": {
+  "heart": 13,
+  "boot_L": 12,
+  "boot_L_2": 11,
+  "crown": 10,
+  "crown_3": 9,
+  "glove_L": 8,
+  "crown_2": 7,
+  "glove_R": 6,
+  "boot_R_2": 5,
+  "boot_R": 4
+ },
+ "gpio": {
+  "BOOT": 0,
+  "LCD_BL": 1,
+  "LCD_RST": 2,
+  "I2C_SDA": 38,
+  "I2C_SCL": 39,
+  "LCD_MOSI": 40,
+  "LCD_DC": 41,
+  "LCD_SCK": 42,
+  "LCD_CS": 44,
+  "UART_TX": 43,
+  "AMP_EN": 14,
+  "I2S_DIN": 21,
+  "I2S_BCLK": 47,
+  "I2S_LRC": 48,
+  "USB_DM": 19,
+  "USB_DP": 20
+ }
+}

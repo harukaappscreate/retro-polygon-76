@@ -1,0 +1,74 @@
+(footprint "Floor_Slot"
+  (version 20221018)
+  (generator pcbnew)
+  (layer "F.Cu")
+  (descr "Four pads under the floor beside the slot for a foot: 1, 2 = front of the skeleton, 3, 4 = its back")
+  (attr exclude_from_pos_files exclude_from_bom)
+  (fp_text reference "REF**"
+    (at 0 -1.2)
+    (layer "F.Fab")
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15)))
+    (tstamp 1ec3418b-bbb3-4039-a087-30cb60640ed0))
+  (fp_text value "Floor_Slot"
+    (at 0 1.2)
+    (layer "F.Fab")
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15)))
+    (tstamp f6b71bd6-0b64-4ab7-a64e-d25bb20f4d39))
+  (pad "1" smd rect
+    (at -1.75 2.65)
+    (size 1.9 2.6)
+    (layers "B.Cu" "B.Mask")
+    (tstamp 33353ce9-e239-481b-a0f1-702c79ae0645))
+  (pad "2" smd rect
+    (at 1.75 2.65)
+    (size 1.9 2.6)
+    (layers "B.Cu" "B.Mask")
+    (tstamp 96c6dc5f-c715-46e9-b4a4-6392c0226a7f))
+  (pad "3" smd rect
+    (at -1.75 -2.65)
+    (size 1.9 2.6)
+    (layers "B.Cu" "B.Mask")
+    (tstamp 27d38c5e-f283-4619-ae48-a5ac5c562b72))
+  (pad "4" smd rect
+    (at 1.75 -2.65)
+    (size 1.9 2.6)
+    (layers "B.Cu" "B.Mask")
+    (tstamp 9bf3f4e3-2eb3-4197-9a64-a4f58f5ce9e6))
+  (fp_line
+    (start -3.9 -4.1)
+    (end 3.9 -4.1)
+    (stroke
+      (width 0.05)
+      (type solid))
+    (layer "F.CrtYd")
+    (tstamp 05beb2fc-9206-485c-be83-776096731fda))
+  (fp_line
+    (start 3.9 -4.1)
+    (end 3.9 4.1)
+    (stroke
+      (width 0.05)
+      (type solid))
+    (layer "F.CrtYd")
+    (tstamp 99065973-1fe3-4621-89ff-db09229c1fc1))
+  (fp_line
+    (start 3.9 4.1)
+    (end -3.9 4.1)
+    (stroke
+      (width 0.05)
+      (type solid))
+    (layer "F.CrtYd")
+    (tstamp 272c5dd5-9970-42b6-84f9-44059c013859))
+  (fp_line
+    (start -3.9 4.1)
+    (end -3.9 -4.1)
+    (stroke
+      (width 0.05)
+      (type solid))
+    (layer "F.CrtYd")
+    (tstamp 636c06fa-8554-4c03-8511-e5aa17baaa17)))

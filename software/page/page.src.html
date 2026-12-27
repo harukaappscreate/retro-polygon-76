@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>RETRO POLYGON 76</title>
+<meta name="description" content="A flat circuit board folds into a low-poly figure. Every edge that closes makes its face and its music finer.">
+<!-- RETRO POLYGON 76, (c) 2026 haruka_apps, MIT License. three.js (c) 2010-2026 three.js authors, MIT License. Everything is in this one file; it asks no other server for anything. -->
+<style>
+@font-face{font-family:Dots;src:url(data:font/woff2;base64,@FONT@) format("woff2");font-display:block}
+:root{--night:#24333c;--dusk:#2c424e;--mist:#c3d0d4;--film:#f2efe6;--gold:#e0ac50;--ink:#1a1b20;--line:#5c7682}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html{color-scheme:dark}
+body{margin:0;background:var(--night);color:var(--film);font:16px/1.6 ui-sans-serif,-apple-system,"Hiragino Sans","Noto Sans JP",sans-serif}
+#stage{position:relative;height:min(70svh,760px);min-height:340px;background:var(--dusk);overflow:hidden}
+#gl{display:block;width:100%;height:100%;touch-action:pan-y;cursor:grab;outline-offset:-3px}
+#lang{position:absolute;top:10px;right:12px}
+h1{position:absolute;left:16px;top:14px;margin:0;max-width:min(17em,68%);font:400 24px/1.33 Dots,monospace;pointer-events:none;text-wrap:balance}
+:lang(ja) h1{font:700 22px/1.4 ui-sans-serif,-apple-system,"Hiragino Sans","Noto Sans JP",sans-serif}
+#state{position:absolute;left:16px;bottom:12px;pointer-events:none;font-size:14px;line-height:1.5;font-variant-numeric:tabular-nums;text-shadow:0 0 4px #14202a,0 0 4px #14202a}
+#dots{display:flex;gap:3px;margin:0 0 5px}#dots i{width:11px;height:11px;background:#1a272fb0;border:1px solid #9fb2ba}#dots i.on{background:var(--gold);border-color:var(--gold)}
+button,a.b,input{font:inherit;color:inherit}
+button{background:#364e5a;border:1px solid var(--line);border-radius:3px;padding:9px 15px;min-height:44px;cursor:pointer}
+button:hover{background:#40596a}button:disabled{opacity:.42;cursor:default}
+button[aria-pressed=true]{background:var(--film);border-color:var(--film);color:var(--ink)}
+#fold{background:var(--gold);border-color:var(--gold);color:var(--ink);font-weight:700;min-width:9.5em}#fold:hover{background:#ecbd68}
+:focus-visible{outline:3px solid #f8dfa8;outline-offset:2px}
+main{max-width:780px;margin:0 auto;padding:10px 16px 60px}
+.row{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;align-items:center;margin:10px 0}
+#bar{flex:1 1 220px;max-width:400px;height:32px;accent-color:var(--gold);margin:0}
+#say{min-height:1.6em;margin:6px auto 2px;text-align:center}
+h2{font:400 24px/1.33 Dots,monospace;margin:52px 0 10px;text-wrap:balance}:lang(ja) h2{font:700 21px/1.45 ui-sans-serif,-apple-system,"Hiragino Sans","Noto Sans JP",sans-serif}
+p,ul{margin:9px 0;max-width:68ch}ul{padding-left:1.2em}li{margin:5px 0}a{color:#f3cf8c}.quiet{color:var(--mist);font-size:14.5px}
+#gens{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:18px 0}#gens figure{margin:0}#gens canvas{width:100%;display:block;image-rendering:pixelated;background:#12162a}#gens figcaption{font-size:14px;line-height:1.5;padding-top:7px}#gens b{font-size:17px;display:block}
+.now canvas{outline:3px solid var(--gold);outline-offset:3px}
+:lang(ja) h1,:lang(ja) h2,:lang(ja) #say{word-break:keep-all;overflow-wrap:anywhere}
+@media (max-width:600px){#stage{height:66svh;display:flex;flex-direction:column}#gl{flex:1;min-height:0}#state{position:static;background:var(--night);padding:10px 16px 0;text-shadow:none;display:flex;flex-wrap:wrap;gap:0 12px;align-items:center}#dots{margin:0!important}h1{font-size:16px;top:12px;max-width:62%}:lang(ja) h1{font-size:17px}#gens{grid-template-columns:repeat(2,1fr)}h2{font-size:16px}.row button{flex:1 1 40%}#bar{flex:1 1 100%;order:-1}#state{font-size:13px}#dots i{width:9px;height:9px}}
+</style>
+</head>
+<body>
+<div id="stage">
+<canvas id="gl" tabindex="0" data-a="figure" aria-label="A figure folded from a circuit board. Drag it to turn it, touch its golden parts."></canvas>
+<h1 data-t="head">A flat circuit board folds into a hero.</h1>
+<button id="lang" lang="ja">日本語</button>
+<div id="state" role="status"><div id="dots" aria-hidden="true"></div><span id="hud"></span></div>
+</div>
+<main>
+<div class="row"><button id="fold"></button><input id="bar" type="range" min="0" max="1000" value="0" data-a="fold" aria-label="How far it is folded"></div>
+<p id="say" aria-live="polite"></p>
+<div class="row"><button id="game"></button><button id="inside" aria-pressed="false" data-t="inside">Look inside</button><button id="tip"></button><button id="snd"></button></div>
+
+<h2 data-t="h2a">Four generations of one face</h2>
+<p data-t="p1">The figure knows how far it is finished. A flat sheet has a face of 8 x 8 dots and a tune for one voice. Every edge that you close with solder brings it closer to the next generation.</p>
+<div id="gens"></div>
+
+<h2 data-t="h2b">The seams are the circuit</h2>
+<p data-t="p2">One wire runs along the outside of the sheet. It is cut in two at 72 of the 79 edges, and only solder joins it again. The board reads this wire in 15 links: that is how it knows. Press “Look inside” while it folds, and watch the wire turn gold.</p>
+
+<h2 data-t="h2c">76 plates, one sheet, no frame</h2>
+<ul>
+<li data-t="l1">The skin is one flexible board, 191 x 360 mm. 75 folds and 157 dots of solder make a closed body, 156 mm high up to its ears.</li>
+<li data-t="l2">The black lines are the print of the board, the white is its film, and crown, gloves, boots and heart are plated with gold. Touch them.</li>
+<li data-t="l3">Inside stands a skeleton, a rigid board with an ESP32-S3, the display and a speaker. Its feet go through the chessboard floor.</li>
+<li data-t="l4">The order of the folds was calculated: with the skeleton inside, no plate runs into another one.</li>
+</ul>
+
+<h2 data-t="h2d">Not built yet</h2>
+<p data-t="p3">Nobody has made this board. What you see is calculated from the files for the factory. Face, tune and game are the same program as in the firmware, but it has never run on the real thing.</p>
+<p><a href="https://github.com/harukaappscreate/retro-polygon-76" data-t="link">All files on GitHub: boards, shape, programs, and a paper pattern to fold it from paper</a></p>
+<p class="quiet" data-t="foot">Keys: arrows up, left, right, down = head, hands, heart, Z and X = feet. An unofficial hobby project by haruka_apps for the Retro Board Jam 2026. No warranty.</p>
+</main>
+<script>@APP@</script>
+</body>
+</html>

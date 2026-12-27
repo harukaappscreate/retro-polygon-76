@@ -1,0 +1,66 @@
+(footprint "Speaker_Pads"
+  (version 20221018)
+  (generator pcbnew)
+  (layer "F.Cu")
+  (descr "Two pads for the wires of the speaker Same Sky CMS-28528N-L152. 1 = red (+), 2 = black (-)")
+  (attr exclude_from_pos_files exclude_from_bom)
+  (fp_text reference "REF**"
+    (at 0 -1.2)
+    (layer "F.Fab")
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15)))
+    (tstamp 3e8f2ffe-ad1e-49d5-852c-bc73ba8fd52e))
+  (fp_text value "Speaker_Pads"
+    (at 0 1.2)
+    (layer "F.Fab")
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15)))
+    (tstamp f15b3fd3-1834-487b-b24a-f377209d4bd1))
+  (pad "1" smd roundrect
+    (at -2 0)
+    (size 2.4 3.2)
+    (layers "F.Cu" "F.Mask")
+    (roundrect_rratio 0.2)
+    (tstamp e6b2ca75-8bec-448c-ae0e-15173cc302dd))
+  (pad "2" smd roundrect
+    (at 2 0)
+    (size 2.4 3.2)
+    (layers "F.Cu" "F.Mask")
+    (roundrect_rratio 0.2)
+    (tstamp 4bebac81-3ea3-44ea-8af8-4b0ca9d7268e))
+  (fp_line
+    (start -3.6 -2)
+    (end 3.6 -2)
+    (stroke
+      (width 0.05)
+      (type solid))
+    (layer "F.CrtYd")
+    (tstamp c64523bc-76c5-4849-8aca-8e9496342ceb))
+  (fp_line
+    (start 3.6 -2)
+    (end 3.6 2)
+    (stroke
+      (width 0.05)
+      (type solid))
+    (layer "F.CrtYd")
+    (tstamp 23d6226f-a954-4b2e-84ad-3523934bf07a))
+  (fp_line
+    (start 3.6 2)
+    (end -3.6 2)
+    (stroke
+      (width 0.05)
+      (type solid))
+    (layer "F.CrtYd")
+    (tstamp e33f6aca-7989-4ab5-a550-9ed4f6e12779))
+  (fp_line
+    (start -3.6 2)
+    (end -3.6 -2)
+    (stroke
+      (width 0.05)
+      (type solid))
+    (layer "F.CrtYd")
+    (tstamp a202aa18-0723-43a0-8aab-e91378d3b471)))

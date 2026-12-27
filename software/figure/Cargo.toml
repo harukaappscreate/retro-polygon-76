@@ -1,0 +1,13 @@
+[package]
+name = "polygon-figure"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+authors = ["haruka_apps"]
+description = "Face, tune, game and senses of the figure. Knows neither the ESP32 nor the browser"
+
+[dependencies]
+libm = "0.2"
+
+[dev-dependencies]
+serde_json = "1"

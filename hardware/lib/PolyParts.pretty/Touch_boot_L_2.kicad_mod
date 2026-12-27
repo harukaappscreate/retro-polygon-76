@@ -1,0 +1,45 @@
+(footprint "Touch_boot_L_2"
+  (version 20221018)
+  (generator pcbnew)
+  (layer "F.Cu")
+  (descr "Golden area boot_L_2, on 1 plates")
+  (attr exclude_from_pos_files exclude_from_bom)
+  (fp_text reference "REF**"
+    (at 0 -1.2)
+    (layer "F.Fab")
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15)))
+    (tstamp 761cf47f-7727-4ded-92c7-8acd419e39ba))
+  (fp_text value "Touch_boot_L_2"
+    (at 0 1.2)
+    (layer "F.Fab")
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15)))
+    (tstamp c447aadc-8e87-4389-824e-11bf0e235eba))
+  (pad "1" thru_hole circle
+    (at 0 0)
+    (size 0.6 0.6)
+    (drill 0.3)
+    (layers "*.Cu")
+    (tstamp efd8f189-1a32-49f3-abb0-b2097018e413))
+  (pad "1" smd custom
+    (at 4.3201 -3.599)
+    (size 0.5 0.5)
+    (layers "F.Cu")
+    (options
+      (clearance outline)
+      (anchor circle))
+    (primitives
+      (gr_poly
+        (pts
+          (xy -12.0669 -5.6417)
+          (xy -12.2266 3.8025)
+          (xy 3.5895 5)
+          (xy 5.9577 -4.2771))
+        (width 0)
+        (fill yes)))
+    (tstamp 58eede37-bea2-443f-896a-112865ca33fe)))

@@ -1,0 +1,183 @@
+(kicad_sch
+  (version 20230121)
+  (generator eeschema)
+  (uuid "ca70d581-9138-4b5f-80d5-1d181c7494e3")
+  (paper "A3")
+  (title_block
+    (title "RETRO POLYGON 76 - skin")
+    (date "2026-12-28")
+    (rev "0.1")
+    (company "haruka_apps")
+    (comment 1 "Retro Board Jam 2026 entry - not built, not tested")
+    (comment 2 "License: MIT (c) 2026 haruka_apps"))
+  (lib_symbols)
+  (sheet
+    (at 35 60)
+    (size 92 40)
+    (fields_autoplaced)
+    (stroke
+      (width 0.3)
+      (type solid))
+    (fill
+      (color 255 244 204 1))
+    (uuid "25b73025-3b37-45b7-9eb8-061c6447e8cb")
+    (property "Sheetname" "Tongue and gold"
+      (at 35 59.3 0)
+      (effects
+        (font
+          (size 2 2))
+        (justify left bottom)))
+    (property "Sheetfile" "retro-polygon-76-skin-tongue.kicad_sch"
+      (at 35 100.6 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left top)))
+    (instances
+      (project "retro-polygon-76-skin"
+        (path "/ca70d581-9138-4b5f-80d5-1d181c7494e3"
+          (page "2")))))
+  (sheet
+    (at 170 60)
+    (size 92 40)
+    (fields_autoplaced)
+    (stroke
+      (width 0.3)
+      (type solid))
+    (fill
+      (color 222 236 255 1))
+    (uuid "e140cfc5-ade0-4579-9fab-c4c82bbd49cc")
+    (property "Sheetname" "Edges"
+      (at 170 59.3 0)
+      (effects
+        (font
+          (size 2 2))
+        (justify left bottom)))
+    (property "Sheetfile" "retro-polygon-76-skin-edges.kicad_sch"
+      (at 170 100.6 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left top)))
+    (instances
+      (project "retro-polygon-76-skin"
+        (path "/ca70d581-9138-4b5f-80d5-1d181c7494e3"
+          (page "3")))))
+  (text "28 contacts, 0.5 mm apart"
+    (at 38 67.5 0)
+    (effects
+      (font
+        (size 1.6 1.6))
+      (justify left bottom))
+    (uuid "fa526178-e7bd-43ee-9a16-e1bfad9fe415"))
+  (text "The tongue is cut out of the window of the face"
+    (at 38 72.7 0)
+    (effects
+      (font
+        (size 1.6 1.6))
+      (justify left bottom))
+    (uuid "b8298db1-a84a-42b8-81df-9a2ebd254d85"))
+  (text "Ten golden areas, one wire each"
+    (at 38 77.9 0)
+    (effects
+      (font
+        (size 1.6 1.6))
+      (justify left bottom))
+    (uuid "b330fff3-e05f-4f7e-8c74-a6a53de2929b"))
+  (text "One line runs along the outline of the sheet."
+    (at 173 67.5 0)
+    (effects
+      (font
+        (size 1.6 1.6))
+      (justify left bottom))
+    (uuid "db02ef34-632f-451e-b3d9-5d5ef8c8712d"))
+  (text "At 72 edges it is open. Solder closes it."
+    (at 173 72.7 0)
+    (effects
+      (font
+        (size 1.6 1.6))
+      (justify left bottom))
+    (uuid "47741c1c-ea12-4402-84f8-23ae94561a85"))
+  (text "16 taps make 15 links"
+    (at 173 77.9 0)
+    (effects
+      (font
+        (size 1.6 1.6))
+      (justify left bottom))
+    (uuid "6831eec2-d90d-43c5-b401-6b09157d3ee5"))
+  (polyline
+    (pts
+      (xy 170 80)
+      (xy 127 80))
+    (stroke
+      (width 0.4)
+      (type default))
+    (uuid "d4635c29-3e77-4265-938f-c29efcf841cb"))
+  (polyline
+    (pts
+      (xy 129.2511 78.9126)
+      (xy 127 80)
+      (xy 129.2511 81.0874))
+    (stroke
+      (width 0.4)
+      (type default))
+    (uuid "40652006-1ec5-48af-b987-db6621ccb409"))
+  (text "16 taps"
+    (at 142 78 0)
+    (effects
+      (font
+        (size 1.6 1.6))
+      (justify left bottom))
+    (uuid "54e246ab-0bd4-4c8f-aa75-6da1df7afa47"))
+  (text "RETRO POLYGON 76 - skin"
+    (at 35 30 0)
+    (effects
+      (font
+        (size 4 4) bold)
+      (justify left bottom))
+    (uuid "cdd98353-c767-4b90-9aa7-8111debfb2b9"))
+  (text "A flat circuit board that folds into a low-poly figure. This is its flexible skin, 76 faces in one piece. It carries no parts.  (rev 0.1, 2026-12-28)"
+    (at 35 37 0)
+    (effects
+      (font
+        (size 2 2))
+      (justify left bottom))
+    (uuid "ff002e76-e86e-407b-8e55-97c634695c37"))
+  (text "Not built, not tested. No warranty."
+    (at 35 130 0)
+    (effects
+      (font
+        (size 1.6 1.6))
+      (justify left bottom))
+    (uuid "683601ec-1965-4f3c-a45a-3fe34afda987"))
+  (text "SE = an edge with two rivets (plated holes) and a bridge of copper on the tab that slides under it. As delivered all of them are open."
+    (at 35 135.5 0)
+    (effects
+      (font
+        (size 1.6 1.6))
+      (justify left bottom))
+    (uuid "c61d046d-bfbb-4c46-8095-884ea97aa12c"))
+  (text "A soldered edge joins contacts 1, 3 and 2. If all edges between two taps are soldered, the two taps are joined."
+    (at 35 141 0)
+    (effects
+      (font
+        (size 1.6 1.6))
+      (justify left bottom))
+    (uuid "d3ecdc70-efa1-4aeb-afbf-9cd9543ec21f"))
+  (text "Seven more edges are too short for two rivets. They only hold and are not in this schematic (in the board file: Seam_29, 58, 59, 74, 75, 78, 79)."
+    (at 35 146.5 0)
+    (effects
+      (font
+        (size 1.6 1.6))
+      (justify left bottom))
+    (uuid "802632fb-5b88-4fdb-8862-77a0533bf982"))
+  (text "The line is open at one place between T15 and T0 on purpose. A closed ring could be read from both sides."
+    (at 35 152 0)
+    (effects
+      (font
+        (size 1.6 1.6))
+      (justify left bottom))
+    (uuid "948070ea-ceb9-4399-bdaa-1e1a8c501e73"))
+  (sheet_instances
+    (path "/"
+      (page "1"))))

@@ -1,0 +1,46 @@
+step,fold,joins,angle_deg
+1,jaw_fc_R + jaw_fc_L,jaw_side_R,37.9
+2,crotch,belly,76.6
+3,glove_under_R + glove_under_L,tip_R,82.2
+4,underjaw_R + underjaw_L,shoulder_R,-95.4
+5,shoulder_R + shoulder_L,sleeve_top_R,-55.4
+6,glove_top_R + glove_top_L,tip_R,82.2
+7,tip_R + tip_L,glove_back_R,77.4
+8,face_front,crown_front,45.0
+9,top,crown_back,49.8
+10,crown_back,face_back,41.7
+11,face_back,jaw_back,33.2
+12,jaw_back,occiput,27.7
+13,occiput,nape,-76.4
+14,nape,upback,14.0
+15,crown_front,top,45.0
+16,glove_front_R + glove_front_L,glove_under_R,110.5
+17,sleeve_front_R + sleeve_front_L,sleeve_top_R,67.0
+18,shin_front_R + shin_front_L,shin_in_R,90.1
+19,shin_in_R + shin_in_L,shin_back_R,90.0
+20,shin_back_R + shin_back_L,shin_out_R,89.6
+21,boot_front_R + boot_front_L,shin_front_R,-35.5
+22,boot_in_R + boot_in_L,sole_R,94.4
+23,boot_back_R + boot_back_L,shin_back_R,-2.0
+24,sole_R + sole_L,boot_back_R,94.4
+25,boot_out_R + boot_out_L,sole_R,103.0
+26,face_fc_R + face_fc_L,crown_fc_R,48.1
+27,sleeve_under_R + sleeve_under_L,glove_under_R,10.0
+28,crown_fc_R + crown_fc_L,crown_side_R,31.6
+29,crown_side_R + crown_side_L,crown_bc_R,32.1
+30,face_side_R + face_side_L,jaw_side_R,47.1
+31,jaw_bc_R + jaw_bc_L,jaw_side_R,49.0
+32,crown_bc_R + crown_bc_L,face_bc_R,46.2
+33,face_bc_R + face_bc_L,jaw_bc_R,14.1
+34,sleeve_top_R + sleeve_top_L,glove_top_R,10.0
+35,jaw_side_R + jaw_side_L,underjaw_R,11.4
+36,shin_out_R + shin_out_L,flank_R,-10.6
+37,flank_R + flank_L,belly,90.0
+38,glove_back_R + glove_back_L,sleeve_back_R,16.3
+39,sleeve_back_R + sleeve_back_L,upback,-3.6
+40,collar,chin,-73.0
+41,belly,chest,36.3
+42,chest,collar,-12.3
+43,chin,jaw_front,13.3
+44,jaw_front,face_front,49.1
+45,upback,back,2.7

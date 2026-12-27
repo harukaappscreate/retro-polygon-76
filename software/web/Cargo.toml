@@ -1,0 +1,15 @@
+[package]
+name = "polygon-web"
+description = "RETRO POLYGON 76 in a browser"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+authors = ["haruka_apps"]
+
+[lib]
+crate-type = ["cdylib"]
+test = false
+doctest = false
+
+[dependencies]
+polygon-figure = { path = "../figure" }

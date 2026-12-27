@@ -1,0 +1,74 @@
+(footprint "Foot"
+  (version 20221018)
+  (generator pcbnew)
+  (layer "F.Cu")
+  (descr "Foot of the skeleton: 1, 2 on the front, 3, 4 on the back. Soldered to the floor from below")
+  (attr exclude_from_pos_files exclude_from_bom)
+  (fp_text reference "REF**"
+    (at 0 -1.2)
+    (layer "F.Fab")
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15)))
+    (tstamp ecb0bb03-e8c6-49f3-a649-47fa6e540b2b))
+  (fp_text value "Foot"
+    (at 0 1.2)
+    (layer "F.Fab")
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15)))
+    (tstamp 5b296fdb-113b-4e02-9f7a-acc4a9c387a0))
+  (pad "1" smd rect
+    (at -1.75 0)
+    (size 1.6 1.8)
+    (layers "F.Cu" "F.Mask")
+    (tstamp 7ddcd8d3-0df7-408c-9b45-c0e68ed303b6))
+  (pad "2" smd rect
+    (at 1.75 0)
+    (size 1.6 1.8)
+    (layers "F.Cu" "F.Mask")
+    (tstamp 0ad42c26-3818-4d3a-b9b9-473510a42f6e))
+  (pad "3" smd rect
+    (at -1.75 0)
+    (size 1.6 1.8)
+    (layers "B.Cu" "B.Mask")
+    (tstamp a948bb7d-c997-40f9-b614-0d5de36b282e))
+  (pad "4" smd rect
+    (at 1.75 0)
+    (size 1.6 1.8)
+    (layers "B.Cu" "B.Mask")
+    (tstamp 724d2761-4e0f-430e-8a20-910d9eeb6bfd))
+  (fp_line
+    (start -2.9 -1.15)
+    (end 2.9 -1.15)
+    (stroke
+      (width 0.05)
+      (type solid))
+    (layer "F.CrtYd")
+    (tstamp d508c801-1686-4a01-95c6-4f3bc289a48a))
+  (fp_line
+    (start 2.9 -1.15)
+    (end 2.9 1.15)
+    (stroke
+      (width 0.05)
+      (type solid))
+    (layer "F.CrtYd")
+    (tstamp cef1d585-1603-44ab-b27e-5dcd8088d46b))
+  (fp_line
+    (start 2.9 1.15)
+    (end -2.9 1.15)
+    (stroke
+      (width 0.05)
+      (type solid))
+    (layer "F.CrtYd")
+    (tstamp ac1217fd-f4f1-4339-922d-27410d2d9cbf))
+  (fp_line
+    (start -2.9 1.15)
+    (end -2.9 -1.15)
+    (stroke
+      (width 0.05)
+      (type solid))
+    (layer "F.CrtYd")
+    (tstamp c9a9bc7e-198e-4794-9c27-18a152242a1b)))
